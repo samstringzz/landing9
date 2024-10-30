@@ -1,11 +1,9 @@
 import heroBg from "../assets/images/blog-details/hero-bg.png";
 import SubPageBanner from "../components/banner/SubPageBanner";
-import Header1 from "../components/header/Header1";
 
 const MeetTheChef = () => {
   return (
     <>
-      <Header1 />
       {/* banner */}
       <SubPageBanner heroBg={heroBg} />
       {/* <!-- meet our exclusive --> */}

@@ -1,5 +1,3 @@
-
-
 const ContactUs = () => {
   return (
     <>
@@ -166,7 +164,7 @@ const ContactUs = () => {
           width="100%"
           height="612"
           frameborder="0"
-          style={{border:"0"}}
+          style={{ border: "0" }}
         ></iframe>
         <div class="form -mt-60 relative z-10">
           <div class="container">

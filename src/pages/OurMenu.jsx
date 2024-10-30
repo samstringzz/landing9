@@ -5,12 +5,10 @@ import BestFoodMenu from "../components/common/BestFoodMenu";
 import BestPizzaMenu from "../components/common/BestPizzaMenu";
 import MarqueeSlider from "../components/common/MarqueeSlider";
 import SectionGap from "../components/common/SectionGap";
-import Header1 from "../components/header/Header1";
 
 const OurMenu = () => {
   return (
     <>
-      <Header1 />
       {/* banner */}
       <SubPageBanner heroBg={heroBg} />
       {/* banner */}
@@ -26,7 +24,7 @@ const OurMenu = () => {
       {/* Best pizza menu */}
 
       {/* marquee slider */}
-      <MarqueeSlider/>
+      <MarqueeSlider />
       {/* marquee slider */}
     </>
   );

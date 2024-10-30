@@ -14,7 +14,6 @@ import Header1 from "../components/header/Header1";
 const AboutUs = () => {
   return (
     <>
-    <Header1/>
       {/* banner */}
       <SubPageBanner heroBg={heroBg} />
       {/* banner */}

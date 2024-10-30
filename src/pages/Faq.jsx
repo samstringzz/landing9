@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState } from "react";
 // import faqImage1 from './assets/images/home-2/faq-1.png';
 // import faqImage2 from './assets/images/home-2/faq-2.png';
 
@@ -22,7 +22,7 @@ const Faq = () => {
               <h1 className="skew-up title font-plus-jakarta-sans font-semibold text-white mb-[60px]">
                 Frequently Asked Questions
               </h1>
-              
+
               {/* Accordion */}
               <div className="">
                 <div className="max-w-full mx-auto">
@@ -40,11 +40,19 @@ const Faq = () => {
                           onClick={() => toggleAccordion(index)}
                         >
                           <div
-                            className={`flex items-center justify-between px-5 md:px-[30px] py-[15px] font-Roboto font-medium text-sm md:text-[20px] leading-[32px] text-white transition-all duration-700 ${selected === index ? 'bg-International-Orange' : ''}`}
+                            className={`flex items-center justify-between px-5 md:px-[30px] py-[15px] font-Roboto font-medium text-sm md:text-[20px] leading-[32px] text-white transition-all duration-700 ${
+                              selected === index
+                                ? "bg-International-Orange"
+                                : ""
+                            }`}
                           >
-                            <span>What kind of recipes can I find on your website?</span>
+                            <span>
+                              What kind of recipes can I find on your website?
+                            </span>
                             <svg
-                              className={`w-5 h-5 text-white transform ${selected === index ? 'rotate-180' : ''}`}
+                              className={`w-5 h-5 text-white transform ${
+                                selected === index ? "rotate-180" : ""
+                              }`}
                               fill="none"
                               strokeLinecap="round"
                               strokeLinejoin="round"
@@ -57,13 +65,20 @@ const Faq = () => {
                           </div>
                         </button>
                         <div
-                          className={`relative overflow-hidden transition-all duration-700 ${selected === index ? 'max-h-auto' : 'max-h-0'}`}
-                          style={selected === index ? { maxHeight: '100%' } : {}}
+                          className={`relative overflow-hidden transition-all duration-700 ${
+                            selected === index ? "max-h-auto" : "max-h-0"
+                          }`}
+                          style={
+                            selected === index ? { maxHeight: "100%" } : {}
+                          }
                         >
                           <div className="py-2 md:py-5 px-5 md:px-[30px] font-jost font-normal text-sm md:text-[16px] leading-[25px] text-white">
                             <p>
-                              It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout.
-                              Many desktop publishing packages and web page editors now use Lorem Ipsum as their default.
+                              It is a long established fact that a reader will
+                              be distracted by the readable content of a page
+                              when looking at its layout. Many desktop
+                              publishing packages and web page editors now use
+                              Lorem Ipsum as their default.
                             </p>
                           </div>
                         </div>
@@ -76,12 +91,32 @@ const Faq = () => {
 
             <div className="col-span-12 lg:col-span-6">
               <div className="flex items-end gap-[30px] relative">
-                <div className="img max-h-[300px] md:max-h-[400px] md:max-w-[100% - 1rem] lg:max-w-xl lg:max-h-[659px] w-full h-full overflow-hidden rounded-[5px] wow bounceInDown" data-wow-duration="2s" data-wow-delay=".5s">
-                  <img className="w-full h-full" src={"faqImage1"} alt="FAQ 1" />
+                <div
+                  className="img max-h-[300px] md:max-h-[400px] md:max-w-[100% - 1rem] lg:max-w-xl lg:max-h-[659px] w-full h-full overflow-hidden rounded-[5px] wow bounceInDown"
+                  data-wow-duration="2s"
+                  data-wow-delay=".5s"
+                >
+                  <img
+                    className="w-full h-full"
+                    src={"faqImage1"}
+                    alt="FAQ 1"
+                  />
                 </div>
-                <div className="vertical-border w-[19px] h-[300px] bg-International-Orange wow bounceInRight" data-wow-duration="2s" data-wow-delay="1s"></div>
-                <div className="img max-w-[200px] lg:max-w-[295px] max-h-[300px] lg:max-h-[400px] w-full h-full overflow-hidden rounded-[20px] bg-white absolute top-[8rem] right-[-0.5rem] lg:right-[-3rem] wow bounceInLeft" data-wow-duration="2s" data-wow-delay="1.5s">
-                  <img className="w-full h-full p-1 md:p-[10px] rounded-[20px]" src={"faqImage2"} alt="FAQ 2" />
+                <div
+                  className="vertical-border w-[19px] h-[300px] bg-International-Orange wow bounceInRight"
+                  data-wow-duration="2s"
+                  data-wow-delay="1s"
+                ></div>
+                <div
+                  className="img max-w-[200px] lg:max-w-[295px] max-h-[300px] lg:max-h-[400px] w-full h-full overflow-hidden rounded-[20px] bg-white absolute top-[8rem] right-[-0.5rem] lg:right-[-3rem] wow bounceInLeft"
+                  data-wow-duration="2s"
+                  data-wow-delay="1.5s"
+                >
+                  <img
+                    className="w-full h-full p-1 md:p-[10px] rounded-[20px]"
+                    src={"faqImage2"}
+                    alt="FAQ 2"
+                  />
                 </div>
               </div>
             </div>
