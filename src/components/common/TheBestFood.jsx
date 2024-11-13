@@ -1,5 +1,6 @@
 import React from "react";
 import { Link } from "react-router-dom";
+import { theBestFood } from "../data/theBestFoodData";
 import theBestFood1 from "./../../assets/images/home-1/best-food-1.png";
 import theBestFood2 from "./../../assets/images/home-1/best-food-2.png";
 import theBestFood3 from "./../../assets/images/home-1/best-food-3.png";
@@ -37,134 +38,42 @@ const TheBestFood = () => {
               <div className="col-span-12 md:col-span-1"></div>
               <div className="col-span-12 md:col-span-10">
                 <div className="grid grid-cols-12 md:gap-x-4 xl:gap-x-[30px]">
-                  <div className="col-span-12 md:col-span-6 lg:col-span-3 mb-[124px] lg:mb-0">
-                    <div className="bg-Dark-Cyan-Green text-center flex items-center justify-center flex-col px-5 pb-[51px] rounded-tl-[4rem] rounded-br-[4rem]">
-                      <div className="img-and-price relative the-best-food-img">
-                        <div
-                          className="img w-full h-full relative wow overlay-anim zoom-effect overflow-hidden"
-                          data-wow-duration="2s"
-                          data-wow-delay="1s"
-                        >
-                          <img
-                            className="w-full h-full"
-                            src={theBestFood1}
-                            alt=""
-                          />
+                  {theBestFood.map((item, index) => (
+                    <div
+                      key={index}
+                      className="col-span-12 md:col-span-6 lg:col-span-3 mb-[124px]"
+                    >
+                      <div className="bg-Dark-Cyan-Green text-center flex items-center justify-center flex-col px-5 pb-[51px] rounded-tl-[4rem] rounded-br-[4rem]">
+                        <div className="img-and-price relative the-best-food-img">
+                          <div
+                            className="img w-full h-full relative wow overlay-anim zoom-effect overflow-hidden"
+                            data-wow-duration="2s"
+                            data-wow-delay={item.animationDelay}
+                          >
+                            <img
+                              className="w-full h-full"
+                              src={item.image}
+                              alt=""
+                            />
+                          </div>
+                          <div className="price absolute top-[3rem] -right-[1.2em] the-best-food-price rounded-full bg-International-Orange flex items-center justify-center font-inter font-bold text-white">
+                            ${item.price}
+                          </div>
                         </div>
-                        <div className="price absolute top-[3rem] -right-[1.2em] the-best-food-price rounded-full bg-International-Orange flex items-center justify-center font-inter font-bold text-white">
-                          $12
+                        <div className="content">
+                          <Link
+                            to="shop-details.html"
+                            className="block the-best-food-title font-plus-jakarta-sans font-bold text-white"
+                          >
+                            {item.name}
+                          </Link>
+                          <p className="the-best-food-desc font-jost font-normal text-white">
+                            {item.description}
+                          </p>
                         </div>
-                      </div>
-                      <div className="content">
-                        <Link
-                          to="shop-details.html"
-                          className="block the-best-food-title font-plus-jakarta-sans font-bold text-white"
-                        >
-                          Lumpia with Suace
-                        </Link>
-                        <p className="the-best-food-desc font-jost font-normal text-white">
-                          Lorem ipsum dolor sit , consectetur adipiscing elit,
-                          sed do eiusmod tempor
-                        </p>
                       </div>
                     </div>
-                  </div>
-                  <div className="col-span-12 md:col-span-6 lg:col-span-3 mb-[124px] lg:mb-0">
-                    <div className="bg-Dark-Cyan-Green text-center flex items-center justify-center flex-col px-5 pb-[51px] rounded-tl-[4rem] rounded-br-[4rem]">
-                      <div className="img-and-price relative the-best-food-img">
-                        <div
-                          className="img w-full h-full  relative wow overlay-anim zoom-effect overflow-hidden"
-                          data-wow-duration="2s"
-                          data-wow-delay="2s"
-                        >
-                          <img
-                            className="w-full h-full"
-                            src={theBestFood2}
-                            alt=""
-                          />
-                        </div>
-                        <div className="price absolute top-[3rem] -right-[1.2em] the-best-food-price rounded-full bg-International-Orange flex items-center justify-center font-inter font-bold text-white">
-                          $12
-                        </div>
-                      </div>
-                      <div className="content">
-                        <Link
-                          to="shop-details.html"
-                          className="block the-best-food-title font-plus-jakarta-sans font-bold text-white"
-                        >
-                          Fish and Veggie
-                        </Link>
-                        <p className="the-best-food-desc font-jost font-normal text-white">
-                          Lorem ipsum dolor sit , consectetur adipiscing elit,
-                          sed do eiusmod tempor
-                        </p>
-                      </div>
-                    </div>
-                  </div>
-                  <div className="col-span-12 md:col-span-6 lg:col-span-3 mb-[124px] lg:mb-0">
-                    <div className="bg-Dark-Cyan-Green text-center flex items-center justify-center flex-col px-5 pb-[51px] rounded-tl-[4rem] rounded-br-[4rem]">
-                      <div className="img-and-price relative the-best-food-img">
-                        <div
-                          className="img w-full h-full relative wow overlay-anim zoom-effect overflow-hidden"
-                          data-wow-duration="2s"
-                          data-wow-delay="3s"
-                        >
-                          <img
-                            className="w-full h-full"
-                            src={theBestFood3}
-                            alt=""
-                          />
-                        </div>
-                        <div className="price absolute top-[3rem] -right-[1.2em] the-best-food-price rounded-full bg-International-Orange flex items-center justify-center font-inter font-bold text-white">
-                          $12
-                        </div>
-                      </div>
-                      <div className="content">
-                        <Link
-                          to="shop-details.html"
-                          className="block the-best-food-title font-plus-jakarta-sans font-bold text-white mb-[21px]"
-                        >
-                          Tofu Chili
-                        </Link>
-                        <p className="the-best-food-desc font-jost font-normal text-white">
-                          Lorem ipsum dolor sit , consectetur adipiscing elit,
-                          sed do eiusmod tempor
-                        </p>
-                      </div>
-                    </div>
-                  </div>
-                  <div className="col-span-12 md:col-span-6 lg:col-span-3 md:mb-[124px] lg:mb-0">
-                    <div className="bg-Dark-Cyan-Green text-center flex items-center justify-center flex-col px-5 pb-[51px] rounded-tl-[4rem] rounded-br-[4rem]">
-                      <div className="img-and-price relative the-best-food-img">
-                        <div
-                          className="img w-full h-full relative wow overlay-anim zoom-effect overflow-hidden"
-                          data-wow-duration="2s"
-                          data-wow-delay="4s"
-                        >
-                          <img
-                            className="w-full h-full"
-                            src={theBestFood4}
-                            alt=""
-                          />
-                        </div>
-                        <div className="price absolute top-[3rem] -right-[1.2em] the-best-food-price rounded-full bg-International-Orange flex items-center justify-center font-inter font-bold text-white">
-                          $12
-                        </div>
-                      </div>
-                      <div className="content">
-                        <Link
-                          to="shop-details.html"
-                          className="block the-best-food-title font-plus-jakarta-sans font-bold text-white"
-                        >
-                          Egg and Cocumber
-                        </Link>
-                        <p className="the-best-food-desc font-jost font-normal text-white">
-                          Lorem ipsum dolor sit , consectetur adipiscing elit,
-                          sed do eiusmod tempor
-                        </p>
-                      </div>
-                    </div>
-                  </div>
+                  ))}
                 </div>
               </div>
             </div>

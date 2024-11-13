@@ -59,7 +59,7 @@ const NewsBlog = () => {
                     Restaurant
                   </h6>
                   <Link
-                    to="blog-details.html"
+                    to="blog-details"
                     className="blockfont-plus-jakarta-sans font-semibold text-[14px] lg:text-[16px] xl:text-[21px] leading-[30px] text-white"
                   >
                     Meet Success the Cale Smashing Book By Addy Osmania
@@ -127,7 +127,7 @@ const NewsBlog = () => {
                     Restaurant
                   </h6>
                   <Link
-                    to="blog-details.html"
+                    to="blog-details"
                     className="blockfont-plus-jakarta-sans font-semibold text-[14px] lg:text-[16px] xl:text-[21px] leading-[30px] text-white"
                   >
                     Practical Design Tips Guidelines For Beginner Designers
@@ -195,7 +195,7 @@ const NewsBlog = () => {
                     Restaurant
                   </h6>
                   <Link
-                    to="blog-details.html"
+                    to="blog-details"
                     className="blockfont-plus-jakarta-sans font-semibold text-[14px] lg:text-[16px] xl:text-[21px] leading-[30px] text-white"
                   >
                     Meet Success the Cale Smashing Book By Addy Osmania

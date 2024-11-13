@@ -2,6 +2,7 @@ import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import React, { useEffect, useRef } from "react";
 import { Link } from "react-router-dom";
+import { bestFoodMenu } from "../data/bestFoodMenu";
 import bestFoodMenu1 from "./../../assets/images/home-1/best-food-menu-1.png";
 import bestFoodMenu2 from "./../../assets/images/home-1/best-food-menu-2.png";
 
@@ -70,81 +71,23 @@ const BestFoodMenu = () => {
               </Link>
             </div>
             <div className="col-span-12 md:order-1 lg:order-2 md:col-span-12 lg:col-span-6">
-              <div
-                className="mb-6 wow bounceInUp"
-                data-wow-duration="1s"
-                data-wow-delay=".5s"
-              >
-                <h4 className="font-plus-jakarta-sans font-semibold lg:text-[20px] xl:text-[24px] leading-[30px] text-white lg:mb-[10px] xl:mb-[15px]">
-                  Cachapas Queso
-                </h4>
-                <p className="font-plus-jakarta-sans font-normal text-base leading-[20px] text-white mb-[5px]">
-                  Chilled tomato, cucumber, garlic,red pepper soup.
-                </p>
-                <p className="relative font-plus-jakarta-sans font-semibold lg:text-[20px] xl:text-[24px] leading-[30px] text-International-Orange text-right before:dashed-border">
-                  <span className="bg-Deep-Teal relative pl-2">$120</span>
-                </p>
-              </div>
-              <div
-                className="mb-6 wow bounceInUp"
-                data-wow-duration="1s"
-                data-wow-delay="1s"
-              >
-                <h4 className="font-plus-jakarta-sans font-semibold lg:text-[20px] xl:text-[24px] leading-[30px] text-white lg:mb-[10px] xl:mb-[15px]">
-                  Perica Arepa
-                </h4>
-                <p className="font-plus-jakarta-sans font-normal text-base leading-[20px] text-white mb-[5px]">
-                  Chilled tomato, cucumber, garlic,red pepper soup.
-                </p>
-                <p className="relative font-plus-jakarta-sans font-semibold lg:text-[20px] xl:text-[24px] leading-[30px] text-International-Orange text-right before:dashed-border">
-                  <span className="bg-Deep-Teal relative pl-2">$160</span>
-                </p>
-              </div>
-              <div
-                className="mb-6 wow bounceInUp"
-                data-wow-duration="1s"
-                data-wow-delay="1.5s"
-              >
-                <h4 className="font-plus-jakarta-sans font-semibold lg:text-[20px] xl:text-[24px] leading-[30px] text-white lg:mb-[10px] xl:mb-[15px]">
-                  Schezwan Noodles
-                </h4>
-                <p className="font-plus-jakarta-sans font-normal text-base leading-[20px] text-white mb-[5px]">
-                  Chilled tomato, cucumber, garlic,red pepper soup.
-                </p>
-                <p className="relative font-plus-jakarta-sans font-semibold lg:text-[20px] xl:text-[24px] leading-[30px] text-International-Orange text-right before:dashed-border">
-                  <span className="bg-Deep-Teal relative pl-2">$90</span>
-                </p>
-              </div>
-              <div
-                className="mb-6 wow bounceInUp"
-                data-wow-duration="1s"
-                data-wow-delay="2s"
-              >
-                <h4 className="font-plus-jakarta-sans font-semibold lg:text-[20px] xl:text-[24px] leading-[30px] text-white lg:mb-[10px] xl:mb-[15px]">
-                  Coconut Chia Bowl
-                </h4>
-                <p className="font-plus-jakarta-sans font-normal text-base leading-[20px] text-white mb-[5px]">
-                  Chilled tomato, cucumber, garlic,red pepper soup.
-                </p>
-                <p className="relative font-plus-jakarta-sans font-semibold lg:text-[20px] xl:text-[24px] leading-[30px] text-International-Orange text-right before:dashed-border">
-                  <span className="bg-Deep-Teal relative pl-2">$320</span>
-                </p>
-              </div>
-              <div
-                className="mb-6 wow bounceInUp"
-                data-wow-duration="1s"
-                data-wow-delay="2.5s"
-              >
-                <h4 className="font-plus-jakarta-sans font-semibold lg:text-[20px] xl:text-[24px] leading-[30px] text-white lg:mb-[10px] xl:mb-[15px]">
-                  Gazpacho
-                </h4>
-                <p className="font-plus-jakarta-sans font-normal text-base leading-[20px] text-white mb-[5px]">
-                  Chilled tomato, cucumber, garlic,red pepper soup.
-                </p>
-                <p className="relative font-plus-jakarta-sans font-semibold lg:text-[20px] xl:text-[24px] leading-[30px] text-International-Orange text-right before:dashed-border">
-                  <span className="bg-Deep-Teal relative pl-2">$170</span>
-                </p>
-              </div>
+              {bestFoodMenu.map((item, index) => (
+                <div key={index}
+                  className="mb-6 wow bounceInUp"
+                  data-wow-duration="1s"
+                  data-wow-delay={item.animationDelay}
+                >
+                  <h4 className="font-plus-jakarta-sans font-semibold lg:text-[20px] xl:text-[24px] leading-[30px] text-white lg:mb-[10px] xl:mb-[15px]">
+                    {item.name}
+                  </h4>
+                  <p className="font-plus-jakarta-sans font-normal text-base leading-[20px] text-white mb-[5px]">
+                    {item.description}
+                  </p>
+                  <p className="relative font-plus-jakarta-sans font-semibold lg:text-[20px] xl:text-[24px] leading-[30px] text-International-Orange text-right before:dashed-border">
+                    <span className="bg-Deep-Teal relative pl-2">${item.price}</span>
+                  </p>
+                </div>
+              ))}
             </div>
             <div className="col-span-12 md:order-2 lg:order-3 md:col-span-6 lg:col-span-3">
               <p className="font-plus-jakarta-sans font-normal lg:text-[18px] xl:text-[24px] leading-[30px] text-transparent text-stroke-1 mb-[30px]">
