@@ -1,3 +1,5 @@
+import { Link } from "react-router-dom";
+
 const ShopDetails = () => {
   return (
     <>
@@ -153,18 +155,18 @@ const ShopDetails = () => {
                   SHARE :
                 </span>
                 <span className="inline-flex items-center justify-start gap-2">
-                  <a className="text-sm block" href="#">
+                  <Link className="text-sm block" to="#">
                     <i className="fa-brands fa-facebook-f"></i>
-                  </a>
-                  <a className="text-sm block" href="#">
+                  </Link>
+                  <Link className="text-sm block" to="#">
                     <i className="fa-brands fa-instagram"></i>
-                  </a>
-                  <a className="text-sm block" href="#">
+                  </Link>
+                  <Link className="text-sm block" to="#">
                     <i className="fa-brands fa-twitter"></i>
-                  </a>
-                  <a className="text-sm block" href="#">
+                  </Link>
+                  <Link className="text-sm block" to="#">
                     <i className="fa-brands fa-linkedin-in"></i>
-                  </a>
+                  </Link>
                 </span>
               </p>
             </div>

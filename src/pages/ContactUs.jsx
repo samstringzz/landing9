@@ -1,3 +1,5 @@
+import { Link } from "react-router-dom";
+
 const ContactUs = () => {
   return (
     <>
@@ -36,18 +38,18 @@ const ContactUs = () => {
                 <h4 class="font-plus-jakarta-sans font-semibold text-[22px] leading-[32px] text-white mb-2">
                   Any Questions
                 </h4>
-                <a
+                <Link
                   class="font-jost font-normal text-[18px] leading-[28px] text-white block"
-                  href="callto:012-345-6789"
+                  to="callto:012-345-6789"
                 >
                   012-345-6789
-                </a>
-                <a
+                </Link>
+                <Link
                   class="font-jost font-normal text-[18px] leading-[28px] text-white block"
-                  href="callto:539-737-1380"
+                  to="callto:539-737-1380"
                 >
                   539-737-1380
-                </a>
+                </Link>
               </div>
             </div>
             <div
@@ -105,18 +107,18 @@ const ContactUs = () => {
                 <h4 class="font-plus-jakarta-sans font-semibold text-[22px] leading-[32px] text-white mb-2">
                   Email Address
                 </h4>
-                <a
+                <Link
                   class="font-jost font-normal text-[18px] leading-[28px] text-white block"
-                  href="mailto:ratter2025@gmail.com"
+                  to="mailto:ratter2025@gmail.com"
                 >
                   ratter2025@gmail.com
-                </a>
-                <a
+                </Link>
+                <Link
                   class="font-jost font-normal text-[18px] leading-[28px] text-white block"
-                  href="mailto:rattercontact@gmail.com"
+                  to="mailto:rattercontact@gmail.com"
                 >
                   rattercontact@gmail.com
-                </a>
+                </Link>
               </div>
             </div>
             <div
@@ -290,8 +292,8 @@ const ContactUs = () => {
                       </div>
                     </div>
                     <div class="col-span-12 text-center">
-                      <a
-                        href="#"
+                      <Link
+                        to="#"
                         class="btn inline-flex items-center justify-center gap-[7px] font-jost font-medium text-[14px] md:text-[18px] leading-[26px] text-white bg-International-Orange py-[8px] md:py-[22.5px] px-[20px] md:px-[31px] mt-[26px] rounded-md"
                       >
                         <span class="btn__ink"></span>
@@ -317,7 +319,7 @@ const ContactUs = () => {
                             </defs>
                           </svg>
                         </span>
-                      </a>
+                      </Link>
                     </div>
                   </div>
                 </form>

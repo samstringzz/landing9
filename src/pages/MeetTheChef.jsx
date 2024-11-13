@@ -48,59 +48,59 @@ const MeetTheChef = () => {
                 />
                 <ul className="absolute bottom-0 right-0 social-icon hidden social-links">
                   <li>
-                    <a
-                      href="#"
+                    <Link
+                      to="#"
                       className="py-3 px-3 bg-International-Orange text-white flex items-center justify-center hover:bg-Eerie-Black transition-all ease-linear duration-300"
                     >
                       <i
                         className="fa-brands fa-facebook-f"
                         aria-hidden="true"
                       ></i>
-                    </a>
+                    </Link>
                   </li>
                   <li>
-                    <a
-                      href="#"
+                    <Link
+                      to="#"
                       className="py-3 px-3 bg-International-Orange text-white flex items-center justify-center hover:bg-Eerie-Black transition-all ease-linear duration-300"
                     >
                       <i
                         className="fa-brands fa-twitter"
                         aria-hidden="true"
                       ></i>
-                    </a>
+                    </Link>
                   </li>
                   <li>
-                    <a
-                      href="#"
+                    <Link
+                      to="#"
                       className="py-3 px-3 bg-International-Orange text-white flex items-center justify-center hover:bg-Eerie-Black transition-all ease-linear duration-300"
                     >
                       <i
                         className="fa-brands fa-instagram"
                         aria-hidden="true"
                       ></i>
-                    </a>
+                    </Link>
                   </li>
                   <li>
-                    <a
-                      href="#"
+                    <Link
+                      to="#"
                       className="py-3 px-3 bg-International-Orange text-white flex items-center justify-center hover:bg-Eerie-Black transition-all ease-linear duration-300"
                     >
                       <i
                         className="fa-brands fa-youtube"
                         aria-hidden="true"
                       ></i>
-                    </a>
+                    </Link>
                   </li>
                 </ul>
               </div>
               <div className="flex items-center justify-between">
                 <div>
-                  <a
-                    href="the-chef-single.html"
+                  <Link
+                    to="the-chef-single.html"
                     className="block font-plus-jakarta-sans font-semibold text-white meet-our-master-teams-name"
                   >
                     Jimmie K. Cryer
-                  </a>
+                  </Link>
                   <p className="font-jost font-medium  text-International-Orange meet-our-master-teams-designation">
                     Ceo &amp; Founder{" "}
                   </p>
@@ -136,59 +136,59 @@ const MeetTheChef = () => {
                 />
                 <ul className="absolute bottom-0 right-0 social-icon hidden social-links">
                   <li>
-                    <a
-                      href="#"
+                    <Link
+                      to="#"
                       className="py-3 px-3 bg-International-Orange text-white flex items-center justify-center hover:bg-Eerie-Black transition-all ease-linear duration-300"
                     >
                       <i
                         className="fa-brands fa-facebook-f"
                         aria-hidden="true"
                       ></i>
-                    </a>
+                    </Link>
                   </li>
                   <li>
-                    <a
-                      href="#"
+                    <Link
+                      to="#"
                       className="py-3 px-3 bg-International-Orange text-white flex items-center justify-center hover:bg-Eerie-Black transition-all ease-linear duration-300"
                     >
                       <i
                         className="fa-brands fa-twitter"
                         aria-hidden="true"
                       ></i>
-                    </a>
+                    </Link>
                   </li>
                   <li>
-                    <a
-                      href="#"
+                    <Link
+                      to="#"
                       className="py-3 px-3 bg-International-Orange text-white flex items-center justify-center hover:bg-Eerie-Black transition-all ease-linear duration-300"
                     >
                       <i
                         className="fa-brands fa-instagram"
                         aria-hidden="true"
                       ></i>
-                    </a>
+                    </Link>
                   </li>
                   <li>
-                    <a
-                      href="#"
+                    <Link
+                      to="#"
                       className="py-3 px-3 bg-International-Orange text-white flex items-center justify-center hover:bg-Eerie-Black transition-all ease-linear duration-300"
                     >
                       <i
                         className="fa-brands fa-youtube"
                         aria-hidden="true"
                       ></i>
-                    </a>
+                    </Link>
                   </li>
                 </ul>
               </div>
               <div className="flex items-center justify-between">
                 <div>
-                  <a
-                    href="the-chef-single.html"
+                  <Link
+                    to="the-chef-single.html"
                     className="block font-plus-jakarta-sans font-semibold text-white meet-our-master-teams-name"
                   >
                     Keneth Conroy
-                  </a>
+                  </Link>
                   <p className="font-jost font-medium text-International-Orange meet-our-master-teams-designation">
                     Senior Chef
                   </p>
@@ -224,59 +224,59 @@ const MeetTheChef = () => {
                 />
                 <ul className="absolute bottom-0 right-0 social-icon hidden social-links">
                   <li>
-                    <a
-                      href="#"
+                    <Link
+                      to="#"
                       className="py-3 px-3 bg-International-Orange text-white flex items-center justify-center hover:bg-Eerie-Black transition-all ease-linear duration-300"
                     >
                       <i
                         className="fa-brands fa-facebook-f"
                         aria-hidden="true"
                       ></i>
-                    </a>
+                    </Link>
                   </li>
                   <li>
-                    <a
-                      href="#"
+                    <Link
+                      to="#"
                       className="py-3 px-3 bg-International-Orange text-white flex items-center justify-center hover:bg-Eerie-Black transition-all ease-linear duration-300"
                     >
                       <i
                         className="fa-brands fa-twitter"
                         aria-hidden="true"
                       ></i>
-                    </a>
+                    </Link>
                   </li>
                   <li>
-                    <a
-                      href="#"
+                    <Link
+                      to="#"
                       className="py-3 px-3 bg-International-Orange text-white flex items-center justify-center hover:bg-Eerie-Black transition-all ease-linear duration-300"
                     >
                       <i
                         className="fa-brands fa-instagram"
                         aria-hidden="true"
                       ></i>
-                    </a>
+                    </Link>
                   </li>
                   <li>
-                    <a
-                      href="#"
+                    <Link
+                      to="#"
                       className="py-3 px-3 bg-International-Orange text-white flex items-center justify-center hover:bg-Eerie-Black transition-all ease-linear duration-300"
                     >
                       <i
                         className="fa-brands fa-youtube"
                         aria-hidden="true"
                       ></i>
-                    </a>
+                    </Link>
                   </li>
                 </ul>
               </div>
               <div className="flex items-center justify-between">
                 <div>
-                  <a
-                    href="the-chef-single.html"
+                  <Link
+                    to="the-chef-single.html"
                     className="block font-plus-jakarta-sans font-semibold meet-our-master-teams-name text-white"
                   >
                     Antony Taylor
-                  </a>
+                  </Link>
                   <p className="font-jost font-medium meet-our-master-teams-designation text-International-Orange">
                     Assistant chef{" "}
                   </p>
@@ -312,59 +312,59 @@ const MeetTheChef = () => {
                 />
                 <ul className="absolute bottom-0 right-0 social-icon hidden social-links">
                   <li>
-                    <a
-                      href="#"
+                    <Link
+                      to="#"
                       className="py-3 px-3 bg-International-Orange text-white flex items-center justify-center hover:bg-Eerie-Black transition-all ease-linear duration-300"
                     >
                       <i
                         className="fa-brands fa-facebook-f"
                         aria-hidden="true"
                       ></i>
-                    </a>
+                    </Link>
                   </li>
                   <li>
-                    <a
-                      href="#"
+                    <Link
+                      to="#"
                       className="py-3 px-3 bg-International-Orange text-white flex items-center justify-center hover:bg-Eerie-Black transition-all ease-linear duration-300"
                     >
                       <i
                         className="fa-brands fa-twitter"
                         aria-hidden="true"
                       ></i>
-                    </a>
+                    </Link>
                   </li>
                   <li>
-                    <a
-                      href="#"
+                    <Link
+                      to="#"
                       className="py-3 px-3 bg-International-Orange text-white flex items-center justify-center hover:bg-Eerie-Black transition-all ease-linear duration-300"
                     >
                       <i
                         className="fa-brands fa-instagram"
                         aria-hidden="true"
                       ></i>
-                    </a>
+                    </Link>
                   </li>
                   <li>
-                    <a
-                      href="#"
+                    <Link
+                      to="#"
                       className="py-3 px-3 bg-International-Orange text-white flex items-center justify-center hover:bg-Eerie-Black transition-all ease-linear duration-300"
                     >
                       <i
                         className="fa-brands fa-youtube"
                         aria-hidden="true"
                       ></i>
-                    </a>
+                    </Link>
                   </li>
                 </ul>
               </div>
               <div className="flex items-center justify-between">
                 <div>
-                  <a
-                    href="the-chef-single.html"
+                  <Link
+                    to="the-chef-single.html"
                     className="block font-plus-jakarta-sans font-semibold meet-our-master-teams-name text-white"
                   >
                     Jame Radley
-                  </a>
+                  </Link>
                   <p className="font-jost font-medium meet-our-master-teams-designation text-International-Orange">
                     Chef Cook
                   </p>
@@ -400,59 +400,59 @@ const MeetTheChef = () => {
                 />
                 <ul className="absolute bottom-0 right-0 social-icon hidden social-links">
                   <li>
-                    <a
-                      href="#"
+                    <Link
+                      to="#"
                       className="py-3 px-3 bg-International-Orange text-white flex items-center justify-center hover:bg-Eerie-Black transition-all ease-linear duration-300"
                     >
                       <i
                         className="fa-brands fa-facebook-f"
                         aria-hidden="true"
                       ></i>
-                    </a>
+                    </Link>
                   </li>
                   <li>
-                    <a
-                      href="#"
+                    <Link
+                      to="#"
                       className="py-3 px-3 bg-International-Orange text-white flex items-center justify-center hover:bg-Eerie-Black transition-all ease-linear duration-300"
                     >
                       <i
                         className="fa-brands fa-twitter"
                         aria-hidden="true"
                       ></i>
-                    </a>
+                    </Link>
                   </li>
                   <li>
-                    <a
-                      href="#"
+                    <Link
+                      to="#"
                       className="py-3 px-3 bg-International-Orange text-white flex items-center justify-center hover:bg-Eerie-Black transition-all ease-linear duration-300"
                     >
                       <i
                         className="fa-brands fa-instagram"
                         aria-hidden="true"
                       ></i>
-                    </a>
+                    </Link>
                   </li>
                   <li>
-                    <a
-                      href="#"
+                    <Link
+                      to="#"
                       className="py-3 px-3 bg-International-Orange text-white flex items-center justify-center hover:bg-Eerie-Black transition-all ease-linear duration-300"
                     >
                       <i
                         className="fa-brands fa-youtube"
                         aria-hidden="true"
                       ></i>
-                    </a>
+                    </Link>
                   </li>
                 </ul>
               </div>
               <div className="flex items-center justify-between">
                 <div>
-                  <a
-                    href="the-chef-single.html"
+                  <Link
+                    to="the-chef-single.html"
                     className="block font-plus-jakarta-sans font-semibold text-white meet-our-master-teams-name"
                   >
                     Jimmie K. Cryer
-                  </a>
+                  </Link>
                   <p className="font-jost font-medium  text-International-Orange meet-our-master-teams-designation">
                     Ceo &amp; Founder{" "}
                   </p>
@@ -488,59 +488,59 @@ const MeetTheChef = () => {
                 />
                 <ul className="absolute bottom-0 right-0 social-icon hidden social-links">
                   <li>
-                    <a
-                      href="#"
+                    <Link
+                      to="#"
                       className="py-3 px-3 bg-International-Orange text-white flex items-center justify-center hover:bg-Eerie-Black transition-all ease-linear duration-300"
                     >
                       <i
                         className="fa-brands fa-facebook-f"
                         aria-hidden="true"
                       ></i>
-                    </a>
+                    </Link>
                   </li>
                   <li>
-                    <a
-                      href="#"
+                    <Link
+                      to="#"
                       className="py-3 px-3 bg-International-Orange text-white flex items-center justify-center hover:bg-Eerie-Black transition-all ease-linear duration-300"
                     >
                       <i
                         className="fa-brands fa-twitter"
                         aria-hidden="true"
                       ></i>
-                    </a>
+                    </Link>
                   </li>
                   <li>
-                    <a
-                      href="#"
+                    <Link
+                      to="#"
                       className="py-3 px-3 bg-International-Orange text-white flex items-center justify-center hover:bg-Eerie-Black transition-all ease-linear duration-300"
                     >
                       <i
                         className="fa-brands fa-instagram"
                         aria-hidden="true"
                       ></i>
-                    </a>
+                    </Link>
                   </li>
                   <li>
-                    <a
-                      href="#"
+                    <Link
+                      to="#"
                       className="py-3 px-3 bg-International-Orange text-white flex items-center justify-center hover:bg-Eerie-Black transition-all ease-linear duration-300"
                     >
                       <i
                         className="fa-brands fa-youtube"
                         aria-hidden="true"
                       ></i>
-                    </a>
+                    </Link>
                   </li>
                 </ul>
               </div>
               <div className="flex items-center justify-between">
                 <div>
-                  <a
-                    href="the-chef-single.html"
+                  <Link
+                    to="the-chef-single.html"
                     className="block font-plus-jakarta-sans font-semibold text-white meet-our-master-teams-name"
                   >
                     Keneth Conroy
-                  </a>
+                  </Link>
                   <p className="font-jost font-medium text-International-Orange meet-our-master-teams-designation">
                     Senior Chef
                   </p>
@@ -576,59 +576,59 @@ const MeetTheChef = () => {
                 />
                 <ul className="absolute bottom-0 right-0 social-icon hidden social-links">
                   <li>
-                    <a
-                      href="#"
+                    <Link
+                      to="#"
                       className="py-3 px-3 bg-International-Orange text-white flex items-center justify-center hover:bg-Eerie-Black transition-all ease-linear duration-300"
                     >
                       <i
                         className="fa-brands fa-facebook-f"
                         aria-hidden="true"
                       ></i>
-                    </a>
+                    </Link>
                   </li>
                   <li>
-                    <a
-                      href="#"
+                    <Link
+                      to="#"
                       className="py-3 px-3 bg-International-Orange text-white flex items-center justify-center hover:bg-Eerie-Black transition-all ease-linear duration-300"
                     >
                       <i
                         className="fa-brands fa-twitter"
                         aria-hidden="true"
                       ></i>
-                    </a>
+                    </Link>
                   </li>
                   <li>
-                    <a
-                      href="#"
+                    <Link
+                      to="#"
                       className="py-3 px-3 bg-International-Orange text-white flex items-center justify-center hover:bg-Eerie-Black transition-all ease-linear duration-300"
                     >
                       <i
                         className="fa-brands fa-instagram"
                         aria-hidden="true"
                       ></i>
-                    </a>
+                    </Link>
                   </li>
                   <li>
-                    <a
-                      href="#"
+                    <Link
+                      to="#"
                       className="py-3 px-3 bg-International-Orange text-white flex items-center justify-center hover:bg-Eerie-Black transition-all ease-linear duration-300"
                     >
                       <i
                         className="fa-brands fa-youtube"
                         aria-hidden="true"
                       ></i>
-                    </a>
+                    </Link>
                   </li>
                 </ul>
               </div>
               <div className="flex items-center justify-between">
                 <div>
-                  <a
-                    href="the-chef-single.html"
+                  <Link
+                    to="the-chef-single.html"
                     className="block font-plus-jakarta-sans font-semibold meet-our-master-teams-name text-white"
                   >
                     Antony Taylor
-                  </a>
+                  </Link>
                   <p className="font-jost font-medium meet-our-master-teams-designation text-International-Orange">
                     Assistant chef{" "}
                   </p>
@@ -664,59 +664,59 @@ const MeetTheChef = () => {
                 />
                 <ul className="absolute bottom-0 right-0 social-icon hidden social-links">
                   <li>
-                    <a
-                      href="#"
+                    <Link
+                      to="#"
                       className="py-3 px-3 bg-International-Orange text-white flex items-center justify-center hover:bg-Eerie-Black transition-all ease-linear duration-300"
                     >
                       <i
                         className="fa-brands fa-facebook-f"
                         aria-hidden="true"
                       ></i>
-                    </a>
+                    </Link>
                   </li>
                   <li>
-                    <a
-                      href="#"
+                    <Link
+                      to="#"
                       className="py-3 px-3 bg-International-Orange text-white flex items-center justify-center hover:bg-Eerie-Black transition-all ease-linear duration-300"
                     >
                       <i
                         className="fa-brands fa-twitter"
                         aria-hidden="true"
                       ></i>
-                    </a>
+                    </Link>
                   </li>
                   <li>
-                    <a
-                      href="#"
+                    <Link
+                      to="#"
                       className="py-3 px-3 bg-International-Orange text-white flex items-center justify-center hover:bg-Eerie-Black transition-all ease-linear duration-300"
                     >
                       <i
                         className="fa-brands fa-instagram"
                         aria-hidden="true"
                       ></i>
-                    </a>
+                    </Link>
                   </li>
                   <li>
-                    <a
-                      href="#"
+                    <Link
+                      to="#"
                       className="py-3 px-3 bg-International-Orange text-white flex items-center justify-center hover:bg-Eerie-Black transition-all ease-linear duration-300"
                     >
                       <i
                         className="fa-brands fa-youtube"
                         aria-hidden="true"
                       ></i>
-                    </a>
+                    </Link>
                   </li>
                 </ul>
               </div>
               <div className="flex items-center justify-between">
                 <div>
-                  <a
-                    href="the-chef-single.html"
+                  <Link
+                    to="the-chef-single.html"
                     className="block font-plus-jakarta-sans font-semibold meet-our-master-teams-name text-white"
                   >
                     Jame Radley
-                  </a>
+                  </Link>
                   <p className="font-jost font-medium meet-our-master-teams-designation text-International-Orange">
                     Chef Cook
                   </p>

@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import NewsBlog3 from "../components/common/NewsBlog3";
 
 const Blog = () => {
@@ -55,8 +56,8 @@ const Blog = () => {
                       src="./assets/images/blog-standard/blog-standard-1.png"
                       alt=""
                     />
-                    <a
-                      href="https://www.youtube.com/watch?v=pGbIOC83-So"
+                    <Link
+                      to="https://www.youtube.com/watch?v=pGbIOC83-So"
                       className="play-btn popup-video before:hidden absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2"
                     >
                       <svg
@@ -96,7 +97,7 @@ const Blog = () => {
                           </clipPath>
                         </defs>
                       </svg>
-                    </a>
+                    </Link>
                   </div>
                   <span className="publish-by-date flex items-center justify-start font-jost font-normal text-[17px] leading-[26px] text-white mb-[11px]">
                     By Admin / 17 Aug 2024 / Digital
@@ -113,8 +114,8 @@ const Blog = () => {
                     practices, and emerging trends that shape the future of
                     international business.
                   </p>
-                  <a
-                    href="blog-details.html"
+                  <Link
+                    to="blog-details.html"
                     className="btn inline-flex items-center justify-center gap-x-[7px] font-jost font-normal leading-[40px] md:leading-[56px] text-[14px] md:text-[14px] text-white bg-International-Orange px-[12px] lg:px-[41px] rounded-md"
                     data-abc="true"
                   >
@@ -134,7 +135,7 @@ const Blog = () => {
                         ></path>
                       </svg>
                     </span>
-                  </a>
+                  </Link>
                 </div>
                 <div className="service-1 zoom-effect mb-[30px]">
                   <div className="img overflow-hidden mb-[25px] wow overlay-anim zoom-effect">
@@ -158,8 +159,8 @@ const Blog = () => {
                     practices, and emerging trends that shape the future of
                     international business.
                   </p>
-                  <a
-                    href="blog-details.html"
+                  <Link
+                    to="blog-details.html"
                     className="btn inline-flex items-center justify-center gap-x-[7px] font-jost font-normal leading-[40px] md:leading-[56px] text-[14px] md:text-[14px] text-white bg-International-Orange px-[12px] lg:px-[41px] rounded-md"
                     data-abc="true"
                   >
@@ -179,7 +180,7 @@ const Blog = () => {
                         ></path>
                       </svg>
                     </span>
-                  </a>
+                  </Link>
                 </div>
                 <div className="service-1 mb-10">
                   <div className="img mb-[25px] wow overlay-anim zoom-effect overflow-hidden">
@@ -201,8 +202,8 @@ const Blog = () => {
                     account and expound the actual teachings the great the
                     master-builder of human happiness. In a free hour...
                   </p>
-                  <a
-                    href="blog-details.html"
+                  <Link
+                    to="blog-details.html"
                     className="btn inline-flex items-center justify-center gap-x-[7px] font-jost font-normal leading-[40px] md:leading-[56px] text-[14px] md:text-[14px] text-white bg-International-Orange px-[12px] lg:px-[41px] rounded-md"
                     data-abc="true"
                   >
@@ -222,33 +223,33 @@ const Blog = () => {
                         ></path>
                       </svg>
                     </span>
-                  </a>
+                  </Link>
                 </div>
                 <nav aria-label="Page navigation example">
                   <ul className="pagination flex items-center justify-center gap-5">
                     <li className="page-item">
-                      <a
+                      <Link
                         className="page-link w-[41px] h-[41px] inline-flex items-center justify-center border border-International-Orange hover:border-International-Orange hover:bg-International-Orange bg-International-Orange text-white font-Poppins font-medium text-[20px] leading-[41px] rounded-full transition-all ease-linear duration-300"
-                        href="#"
+                        to="#"
                       >
                         1
-                      </a>
+                      </Link>
                     </li>
                     <li className="page-item">
-                      <a
+                      <Link
                         className="page-link w-[41px] h-[41px] inline-flex items-center justify-center border border-white hover:border-International-Orange hover:bg-International-Orange text-white font-Poppins font-medium text-[20px] leading-[41px] rounded-full transition-all ease-linear duration-300"
-                        href="#"
+                        to="#"
                       >
                         2
-                      </a>
+                      </Link>
                     </li>
                     <li className="page-item">
-                      <a
+                      <Link
                         className="page-link w-[41px] h-[41px] inline-flex items-center justify-center border border-white hover:border-International-Orange hover:bg-International-Orange text-white font-Poppins font-medium text-[20px] leading-[41px] rounded-full transition-all ease-linear duration-300"
-                        href="#"
+                        to="#"
                       >
                         <i className="fa-solid fa-chevron-right"></i>
-                      </a>
+                      </Link>
                     </li>
                   </ul>
                 </nav>
@@ -296,9 +297,9 @@ const Blog = () => {
                   </h2>
                   <ul className="flex items-start justify-start flex-col gap-7 w-full">
                     <li className="w-full font-nunito font-bold text-[17px] leading-[26px] group">
-                      <a
+                      <Link
                         className="flex items-center justify-between border-b border-white/10 pb-[15px] w-full text-white group-hover:text-International-Orange group-hover:border-International-Orange transition-all ease-linear duration-300"
-                        href="#"
+                        to="#"
                       >
                         App Development
                         <span>
@@ -316,12 +317,12 @@ const Blog = () => {
                             />
                           </svg>
                         </span>
-                      </a>
+                      </Link>
                     </li>
                     <li className="w-full font-nunito font-bold text-[17px] leading-[26px] group">
-                      <a
+                      <Link
                         className="flex items-center justify-between border-b border-white/10 pb-[15px] w-full text-white group-hover:text-International-Orange group-hover:border-International-Orange transition-all ease-linear duration-300"
-                        href="service.html"
+                        to="service.html"
                       >
                         SEO Marketing
                         <span>
@@ -339,12 +340,12 @@ const Blog = () => {
                             />
                           </svg>
                         </span>
-                      </a>
+                      </Link>
                     </li>
                     <li className="w-full font-nunito font-bold text-[17px] leading-[26px] group">
-                      <a
+                      <Link
                         className="flex items-center justify-between border-b border-white/10 pb-[15px] w-full text-white group-hover:text-International-Orange group-hover:border-International-Orange transition-all ease-linear duration-300"
-                        href="service.html"
+                        to="service.html"
                       >
                         SEO Analysis
                         <span>
@@ -362,12 +363,12 @@ const Blog = () => {
                             />
                           </svg>
                         </span>
-                      </a>
+                      </Link>
                     </li>
                     <li className="w-full font-nunito font-bold text-[17px] leading-[26px] group">
-                      <a
+                      <Link
                         className="flex items-center justify-between border-b border-white/10 pb-[15px] w-full text-white group-hover:text-International-Orange group-hover:border-International-Orange transition-all ease-linear duration-300"
-                        href="service.html"
+                        to="service.html"
                       >
                         SEO Optimization
                         <span>
@@ -385,12 +386,12 @@ const Blog = () => {
                             />
                           </svg>
                         </span>
-                      </a>
+                      </Link>
                     </li>
                     <li className="w-full font-nunito font-bold text-[17px] leading-[26px] group">
-                      <a
+                      <Link
                         className="flex items-center justify-between border-b border-white/10 pb-[15px] w-full text-white group-hover:text-International-Orange group-hover:border-International-Orange transition-all ease-linear duration-300"
-                        href="service.html"
+                        to="service.html"
                       >
                         Social Media
                         <span>
@@ -408,12 +409,12 @@ const Blog = () => {
                             />
                           </svg>
                         </span>
-                      </a>
+                      </Link>
                     </li>
                     <li className="w-full font-nunito font-bold text-[17px] leading-[26px] group">
-                      <a
+                      <Link
                         className="flex items-center justify-between border-b border-white/10 pb-[15px] w-full text-white group-hover:text-International-Orange group-hover:border-International-Orange transition-all ease-linear duration-300"
-                        href="service.html"
+                        to="service.html"
                       >
                         Marketing Strategy
                         <span>
@@ -431,7 +432,7 @@ const Blog = () => {
                             />
                           </svg>
                         </span>
-                      </a>
+                      </Link>
                     </li>
                   </ul>
                 </div>
@@ -634,76 +635,76 @@ const Blog = () => {
                   </h2>
                   <ul className="flex items-center justify-start flex-wrap gap-[9px]">
                     <li>
-                      <a
+                      <Link
                         className="inline-block border border-International-Orange hover:bg-International-Orange text-white font-Poppins font-medium text-[15px] leading-[45px] rounded-[3px] px-6 transition-all ease-linear duration-300"
-                        href="blog-standard.html"
+                        to="blog-standard.html"
                       >
                         Social Media
-                      </a>
+                      </Link>
                     </li>
                     <li>
-                      <a
+                      <Link
                         className="inline-block border border-International-Orange hover:bg-International-Orange text-white font-Poppins font-medium text-[15px] leading-[45px] rounded-[3px] px-6 transition-all ease-linear duration-300"
-                        href="blog-standard.html"
+                        to="blog-standard.html"
                       >
                         Digital
-                      </a>
+                      </Link>
                     </li>
                     <li>
-                      <a
+                      <Link
                         className="inline-block border border-International-Orange hover:bg-International-Orange text-white font-Poppins font-medium text-[15px] leading-[45px] rounded-[3px] px-6 transition-all ease-linear duration-300"
-                        href="blog-standard.html"
+                        to="blog-standard.html"
                       >
                         Marketing
-                      </a>
+                      </Link>
                     </li>
                     <li>
-                      <a
+                      <Link
                         className="inline-block border border-International-Orange hover:bg-International-Orange text-white font-Poppins font-medium text-[15px] leading-[45px] rounded-[3px] px-6 transition-all ease-linear duration-300"
-                        href="blog-standard.html"
+                        to="blog-standard.html"
                       >
                         Social
-                      </a>
+                      </Link>
                     </li>
                     <li>
-                      <a
+                      <Link
                         className="inline-block border border-International-Orange hover:bg-International-Orange text-white font-Poppins font-medium text-[15px] leading-[45px] rounded-[3px] px-6 transition-all ease-linear duration-300"
-                        href="blog-standard.html"
+                        to="blog-standard.html"
                       >
                         SEO Services
-                      </a>
+                      </Link>
                     </li>
                     <li>
-                      <a
+                      <Link
                         className="inline-block border border-International-Orange hover:bg-International-Orange text-white font-Poppins font-medium text-[15px] leading-[45px] rounded-[3px] px-6 transition-all ease-linear duration-300"
-                        href="blog-standard.html"
+                        to="blog-standard.html"
                       >
                         SEO{" "}
-                      </a>
+                      </Link>
                     </li>
                     <li>
-                      <a
+                      <Link
                         className="inline-block border border-International-Orange hover:bg-International-Orange text-white font-Poppins font-medium text-[15px] leading-[45px] rounded-[3px] px-6 transition-all ease-linear duration-300"
-                        href="blog-standard.html"
+                        to="blog-standard.html"
                       >
                         Education
-                      </a>
+                      </Link>
                     </li>
                     <li>
-                      <a
+                      <Link
                         className="inline-block border border-International-Orange hover:bg-International-Orange text-white font-Poppins font-medium text-[15px] leading-[45px] rounded-[3px] px-6 transition-all ease-linear duration-300"
-                        href="blog-standard.html"
+                        to="blog-standard.html"
                       >
                         America
-                      </a>
+                      </Link>
                     </li>
                     <li>
-                      <a
+                      <Link
                         className="inline-block border border-International-Orange hover:bg-International-Orange text-white font-Poppins font-medium text-[15px] leading-[45px] rounded-[3px] px-6 transition-all ease-linear duration-300"
-                        href="blog-standard.html"
+                        to="blog-standard.html"
                       >
                         Analysis
-                      </a>
+                      </Link>
                     </li>
                   </ul>
                 </div>

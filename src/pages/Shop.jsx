@@ -62,12 +62,12 @@ const Shop = () => {
                       </div>
                     </div>
                     <div className="content">
-                      <a
-                        href="shop-details.html"
+                      <Link
+                        to="shop-details.html"
                         className="block the-best-food-title font-plus-jakarta-sans font-bold text-white"
                       >
                         Lumpia with Suace
-                      </a>
+                      </Link>
                       <p className="the-best-food-desc font-jost font-normal text-white">
                         Lorem ipsum dolor sit , consectetur adipiscing elit, sed
                         do eiusmod tempor{" "}
@@ -102,12 +102,12 @@ const Shop = () => {
                       </div>
                     </div>
                     <div className="content">
-                      <a
-                        href="shop-details.html"
+                      <Link
+                        to="shop-details.html"
                         className="block the-best-food-title font-plus-jakarta-sans font-bold text-white"
                       >
                         Fish and Veggie
-                      </a>
+                      </Link>
                       <p className="the-best-food-desc font-jost font-normal text-white">
                         Lorem ipsum dolor sit , consectetur adipiscing elit, sed
                         do eiusmod tempor{" "}
@@ -142,12 +142,12 @@ const Shop = () => {
                       </div>
                     </div>
                     <div className="content">
-                      <a
-                        href="shop-details.html"
+                      <Link
+                        to="shop-details.html"
                         className="block the-best-food-title font-plus-jakarta-sans font-bold text-white mb-[21px]"
                       >
                         Tofu Chili
-                      </a>
+                      </Link>
                       <p className="the-best-food-desc font-jost font-normal text-white">
                         Lorem ipsum dolor sit , consectetur adipiscing elit, sed
                         do eiusmod tempor{" "}
@@ -182,12 +182,12 @@ const Shop = () => {
                       </div>
                     </div>
                     <div className="content">
-                      <a
-                        href="shop-details.html"
+                      <Link
+                        to="shop-details.html"
                         className="block the-best-food-title font-plus-jakarta-sans font-bold text-white"
                       >
                         Egg and Cocumber
-                      </a>
+                      </Link>
                       <p className="the-best-food-desc font-jost font-normal text-white">
                         Lorem ipsum dolor sit , consectetur adipiscing elit, sed
                         do eiusmod tempor{" "}
@@ -222,12 +222,12 @@ const Shop = () => {
                       </div>
                     </div>
                     <div className="content">
-                      <a
-                        href="shop-details.html"
+                      <Link
+                        to="shop-details.html"
                         className="block the-best-food-title font-plus-jakarta-sans font-bold text-white"
                       >
                         Lumpia with Suace
-                      </a>
+                      </Link>
                       <p className="the-best-food-desc font-jost font-normal text-white">
                         Lorem ipsum dolor sit , consectetur adipiscing elit, sed
                         do eiusmod tempor{" "}
@@ -262,12 +262,12 @@ const Shop = () => {
                       </div>
                     </div>
                     <div className="content">
-                      <a
-                        href="shop-details.html"
+                      <Link
+                        to="shop-details.html"
                         className="block the-best-food-title font-plus-jakarta-sans font-bold text-white"
                       >
                         Fish and Veggie
-                      </a>
+                      </Link>
                       <p className="the-best-food-desc font-jost font-normal text-white">
                         Lorem ipsum dolor sit , consectetur adipiscing elit, sed
                         do eiusmod tempor{" "}
@@ -302,12 +302,12 @@ const Shop = () => {
                       </div>
                     </div>
                     <div className="content">
-                      <a
-                        href="shop-details.html"
+                      <Link
+                        to="shop-details.html"
                         className="block the-best-food-title font-plus-jakarta-sans font-bold text-white mb-[21px]"
                       >
                         Tofu Chili
-                      </a>
+                      </Link>
                       <p className="the-best-food-desc font-jost font-normal text-white">
                         Lorem ipsum dolor sit , consectetur adipiscing elit, sed
                         do eiusmod tempor{" "}
@@ -342,12 +342,12 @@ const Shop = () => {
                       </div>
                     </div>
                     <div className="content">
-                      <a
-                        href="shop-details.html"
+                      <Link
+                        to="shop-details.html"
                         className="block the-best-food-title font-plus-jakarta-sans font-bold text-white"
                       >
                         Egg and Cocumber
-                      </a>
+                      </Link>
                       <p className="the-best-food-desc font-jost font-normal text-white">
                         Lorem ipsum dolor sit , consectetur adipiscing elit, sed
                         do eiusmod tempor{" "}

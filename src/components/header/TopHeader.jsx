@@ -186,8 +186,8 @@ const TopHeader = () => {
                     </span>
                     734 H, Bryan Burlington, NC 27215
                   </p>
-                  <a
-                    href="#"
+                  <Link
+                    to="#"
                     className="text-right font-jost font-normal md:text-[12px] lg:text-[12px] xl:text-[15px] leading-[24px] inline-flex items-center justify-start gap-[7px]"
                   >
                     <span>
@@ -205,7 +205,7 @@ const TopHeader = () => {
                       </svg>{" "}
                     </span>
                     Login or Register
-                  </a>
+                  </Link>
                 </div>
               </div>
             </div>

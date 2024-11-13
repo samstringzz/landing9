@@ -52,36 +52,36 @@ const ChefDetails = () => {
               </div>
               <ul className="flex items-center justify-start gap-[10px]">
                 <li>
-                  <a
+                  <Link
                     className="border rounded-full w-[45px] h-[45px] inline-flex items-center justify-center border-International-Orange text-International-Orange hover:bg-International-Orange hover:text-white transition-all ease-linear duration-300"
-                    href="#"
+                    to="#"
                   >
                     <i className="fa-brands fa-facebook-f"></i>
-                  </a>
+                  </Link>
                 </li>
                 <li>
-                  <a
+                  <Link
                     className="border rounded-full w-[45px] h-[45px] inline-flex items-center justify-center border-International-Orange text-International-Orange hover:bg-International-Orange hover:text-white transition-all ease-linear duration-300"
-                    href="#"
+                    to="#"
                   >
                     <i className="fa-brands fa-instagram"></i>
-                  </a>
+                  </Link>
                 </li>
                 <li>
-                  <a
+                  <Link
                     className="border rounded-full w-[45px] h-[45px] inline-flex items-center justify-center border-International-Orange text-International-Orange hover:bg-International-Orange hover:text-white transition-all ease-linear duration-300"
-                    href="#"
+                    to="#"
                   >
                     <i className="fa-brands fa-twitter"></i>
-                  </a>
+                  </Link>
                 </li>
                 <li>
-                  <a
+                  <Link
                     className="border rounded-full w-[45px] h-[45px] inline-flex items-center justify-center border-International-Orange text-International-Orange hover:bg-International-Orange hover:text-white transition-all ease-linear duration-300"
-                    href="#"
+                    to="#"
                   >
                     <i className="fa-brands fa-linkedin-in"></i>
-                  </a>
+                  </Link>
                 </li>
               </ul>
             </div>

@@ -325,20 +325,20 @@ const Header3 = () => {
                           <div className="absolute right-0 w-max mt-2 origin-top-right bg-Deep-Teal z-[1]">
                             <ul aria-labelledby="dropdownLargeButton">
                               <li>
-                                <a
-                                  href="shop-pages"
+                                <Link
+                                  to="shop-pages"
                                   className="block text-white hover:text-Deep-Teal hover:bg-white py-2 px-3"
                                 >
                                   Shop Pages
-                                </a>
+                                </Link>
                               </li>
                               <li>
-                                <a
-                                  href="shop-details"
+                                <Link
+                                  to="shop-details"
                                   className="block text-white hover:text-Deep-Teal hover:bg-white py-2 px-3"
                                 >
                                   Shop Details
-                                </a>
+                                </Link>
                               </li>
                             </ul>
                           </div>
