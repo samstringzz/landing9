@@ -1,6 +1,7 @@
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import React, { useEffect, useRef } from "react";
+import { Link } from "react-router-dom";
 import bestFoodMenu1 from "./../../assets/images/home-1/best-food-menu-1.png";
 import bestFoodMenu2 from "./../../assets/images/home-1/best-food-menu-2.png";
 
@@ -61,12 +62,12 @@ const BestFoodMenu = () => {
               <div className="img lg:max-h-[440px] xl:max-h-[469px] max-w-[375px] w-full h-full lg:pb-[35px] xl:pb-[47px] wow overlay-anim zoom-effect overflow-hidden">
                 <img className="w-full h-full" src={bestFoodMenu1} alt="" />
               </div>
-              <a
-                href="our-menu.html"
+              <Link
+                to="our-menu.html"
                 className="font-plus-jakarta-sans font-medium lg:text-[18px] xl:text-[24px] leading-[30px] text-International-Orange text-center underline block"
               >
                 VIEW ALL MENU
-              </a>
+              </Link>
             </div>
             <div className="col-span-12 md:order-1 lg:order-2 md:col-span-12 lg:col-span-6">
               <div

@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import newsBlog1 from "./../../assets/images/home-2/news-blog-1.png";
 import newsBlog2 from "./../../assets/images/home-2/news-blog-2.png";
 import newsBlog3 from "./../../assets/images/home-2/news-blog-3.png";
@@ -44,7 +45,7 @@ const NewsBlog2 = () => {
                         <div className="img w-full h-full mb-[25px] wow overlay-anim zoom-effect overflow-hidden">
                             <img className="w-full h-full" src={newsBlog1} alt=""/>
                         </div>
-                        <a href="blog-details.html" className="flex items-center justify-between">
+                        <Link to="blog-details.html" className="flex items-center justify-between">
                             <span className="font-manrope font-semibold text-[18px] leading-[24px] text-white">Read
                                 More</span>
                             <span
@@ -57,7 +58,7 @@ const NewsBlog2 = () => {
                                         stroke-linejoin="round" />
                                 </svg>
                             </span>
-                        </a>
+                        </Link>
                     </div>
                 </div>
                 <div className="col-span-12 md:col-span-6 lg:col-span-4 bg-Deep-Teal">
@@ -73,7 +74,7 @@ const NewsBlog2 = () => {
                         <div className="img w-full h-full mb-[25px] wow overlay-anim zoom-effect overflow-hidden">
                             <img className="w-full h-full" src={newsBlog2} alt=""/>
                         </div>
-                        <a href="blog-details.html" className="flex items-center justify-between">
+                        <Link to="blog-details.html" className="flex items-center justify-between">
                             <span className="font-manrope font-semibold text-[18px] leading-[24px] text-white">Read
                                 More</span>
                             <span
@@ -86,7 +87,7 @@ const NewsBlog2 = () => {
                                         stroke-linejoin="round" />
                                 </svg>
                             </span>
-                        </a>
+                        </Link>
                     </div>
                 </div>
                 <div className="col-span-12 md:col-span-6 lg:col-span-4 bg-Deep-Teal">
@@ -103,7 +104,7 @@ const NewsBlog2 = () => {
                         <div className="img w-full h-full mb-[25px] wow overlay-anim zoom-effect overflow-hidden">
                             <img className="w-full h-full" src={newsBlog3} alt=""/>
                         </div>
-                        <a href="blog-details.html" className="flex items-center justify-between">
+                        <Link to="blog-details.html" className="flex items-center justify-between">
                             <span className="font-manrope font-semibold text-[18px] leading-[24px] text-white">Read
                                 More</span>
                             <span
@@ -116,7 +117,7 @@ const NewsBlog2 = () => {
                                         stroke-linejoin="round" />
                                 </svg>
                             </span>
-                        </a>
+                        </Link>
                     </div>
                 </div>
             </div>

@@ -1,10 +1,11 @@
 import React from "react";
+import { Link } from "react-router-dom";
 import discount from "./../../assets/images/home-3/discount.png";
 
 const BestBurger = () => {
   return (
     <>
-      <div className="the-best-burger bg-best-burger-place cover bg-center py-[70px] lg:pt-[125px] lg:pb-[99px] relative fade-in overflow-hidden">
+      <div className="the-best-burger bg-best-burger-place bg-cover bg-center py-[70px] lg:pt-[125px] lg:pb-[99px] relative fade-in overflow-hidden">
         <div className="container">
           <div className="grid grid-cols-12 gap-4">
             <div className="col-span-12 md:col-span-6">
@@ -25,8 +26,8 @@ const BestBurger = () => {
                 velit. Nulla mollis sollicitudin lacus id ornare. Phasellus
                 laoreet nulla et nulla sagittis, sit amet cursus urna mollis.
               </p>
-              <a
-                href="shop-pages.html"
+              <Link
+                to="shop-pages.html"
                 className="btn inline-flex items-center justify-center gap-[7px] bg-Beer px-[46px] rounded-md font-jost font-semibold text-[18px] leading-[58px] text-white"
                 data-abc="true"
               >
@@ -46,7 +47,7 @@ const BestBurger = () => {
                     ></path>
                   </svg>
                 </span>
-              </a>
+              </Link>
             </div>
           </div>
         </div>

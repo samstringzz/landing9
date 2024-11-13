@@ -1,13 +1,14 @@
 import React from "react";
+import { Link } from "react-router-dom";
 
 const FoodPlaySection = () => {
   return (
     <>
       <div className="food-play-wrapper relative bg-home-1-play-bg bg-cover bg-center h-[300px] md:h-[555px] flex items-center justify-center fade-in  overflow-hidden">
         <div className="video-play-btn ripple">
-          <a
+          <Link
             className="btn play-btn popup-video w-[100px] md:w-[148px] h-[100px] md:h-[148px] !rounded-full bg-International-Orange flex items-center justify-center flex-col font-plus-jakarta-sans font-medium md:font-semibold text-xs md:text-base leading-[20px] text-white"
-            href="https://www.youtube.com/watch?v=pGbIOC83-So"
+            to="https://www.youtube.com/watch?v=pGbIOC83-So"
           >
             <span className="btn__ink"></span>
             <div className="btn__inner flex items-center justify-center flex-col">
@@ -37,7 +38,7 @@ const FoodPlaySection = () => {
               </svg>
               play video
             </div>
-          </a>
+          </Link>
         </div>
       </div>
     </>

@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 import theEvening from "../../assets/images/reservation/the-evening.png";
 
 const ContactInfoMap = () => {
@@ -19,19 +20,19 @@ const ContactInfoMap = () => {
                     like readable English.{" "}
                   </p>
                   <div className="flex items-center justify-start gap-[87px] flex-col md:flex-row">
-                    <a
-                      href="#"
+                    <Link
+                      to="#"
                       className="btn font-josefinsans font-medium text-[22px] leading-[68px] text-International-Orange bg-white border border-International-Orange px-[50px]"
                     >
                       <span className="btn__ink"></span>
                       <div className="btn__inner">Book a Table</div>
-                    </a>
-                    <a
-                      href="#"
+                    </Link>
+                    <Link
+                      to="#"
                       className=" font-jost font-medium text-[22px] leading-[27px] text-white"
                     >
                       Get in touch
-                    </a>
+                    </Link>
                   </div>
                 </div>
                 <div className="img absolute top-0 left-0 w-full h-full">

@@ -38,7 +38,6 @@ const CountingPart = () => {
               <div className="flex items-center justify-between flex-col md:flex-row">
                 <div className="text-center">
                   <h2 className="font-plus-jakarta-sans font-bold text-[45px] lg:text-[96px] leading-[120px] text-white mb-5 lg:mb-[47px]">
-                    {/* <span className="counter">25</span> */}
                     <span
                       className="counter"
                       data-count="25"

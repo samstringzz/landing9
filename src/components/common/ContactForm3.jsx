@@ -1,6 +1,7 @@
 import React, { useState } from "react";
 import DatePicker from 'react-datepicker';
 import "react-datepicker/dist/react-datepicker.css";
+import { Link } from "react-router-dom";
 
 const ContactForm3 = () => {
   const [startDate, setStartDate] = useState(new Date());
@@ -101,7 +102,7 @@ const ContactForm3 = () => {
                                 </div>
                             </div>
                             <div className="col-span-12 text-center">
-                                <a href="#"
+                                <Link to="#"
                                     className="btn inline-flex items-center justify-center gap-[7px] font-jost font-medium text-[14px] md:text-[18px] leading-[26px] text-white bg-International-Orange py-[8px] md:py-[22.5px] px-[20px] md:px-[31px] mt-[26px] rounded-md">
                                     <span className="btn__ink"></span>
                                     <div className="btn__inner">Book A Table</div>
@@ -113,7 +114,7 @@ const ContactForm3 = () => {
                                                 fill="#fff" />
                                         </svg>
                                     </span>
-                                </a>
+                                </Link>
                             </div>
                         </div>
                     </form>

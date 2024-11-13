@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 import pizza from "./../../assets/images/home-2/pizza.png";
 import pizzon1 from "./../../assets/images/home-2/pizzon-1.png";
 import pizzon2 from "./../../assets/images/home-2/pizzon-2.png";
@@ -57,9 +58,9 @@ const FreshPizzion = () => {
               <span className="font-jost font-normal the-best-food-title text-white mb-5 block">
                 $55.00
               </span>
-              <a
+              <Link
                 className="btn border border-Bright-Orange inline-flex items-center justify-center gap-[7px] font-jost font-semibold the-best-food-desc leading-[50px] text-Bright-Orange px-[31px] rounded-[6px]"
-                href="shop-details.html"
+                to="shop-details.html"
               >
                 <span className="btn__ink"></span>
                 <div className="btn__inner">Select Options</div>
@@ -77,7 +78,7 @@ const FreshPizzion = () => {
                     />
                   </svg>
                 </span>
-              </a>
+              </Link>
             </div>
             <div className="col-span-12 lg:col-span-4 text-center mb-[124px] lg:mb-0">
               <div
@@ -101,9 +102,9 @@ const FreshPizzion = () => {
               <span className="font-jost font-normal the-best-food-title text-white mb-5 block">
                 $99.00
               </span>
-              <a
+              <Link
                 className="btn border border-Bright-Orange inline-flex items-center justify-center gap-[7px] font-jost font-semibold the-best-food-desc leading-[50px] text-Bright-Orange px-[31px] rounded-[6px]"
-                href="shop-details.html"
+                to="shop-details.html"
               >
                 <span className="btn__ink"></span>
                 <div className="btn__inner">Select Options</div>
@@ -121,7 +122,7 @@ const FreshPizzion = () => {
                     />
                   </svg>
                 </span>
-              </a>
+              </Link>
             </div>
             <div className="col-span-12 lg:col-span-4 text-center">
               <div
@@ -145,9 +146,9 @@ const FreshPizzion = () => {
               <span className="font-jost font-normal the-best-food-title text-white mb-5 block">
                 $73.00
               </span>
-              <a
+              <Link
                 className="btn border border-Bright-Orange inline-flex items-center justify-center gap-[7px] font-jost font-semibold the-best-food-desc leading-[50px] text-Bright-Orange px-[31px] rounded-[6px]"
-                href="shop-details.html"
+                to="shop-details.html"
               >
                 <span className="btn__ink"></span>
                 <div className="btn__inner">Select Options</div>
@@ -165,7 +166,7 @@ const FreshPizzion = () => {
                     />
                   </svg>
                 </span>
-              </a>
+              </Link>
             </div>
           </div>
         </div>

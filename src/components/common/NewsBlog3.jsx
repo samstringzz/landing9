@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 import leafImg from "../../assets/images/home-3/leaf.png";
 import newsBlog1 from "../../assets/images/home-3/news-blog-1.png";
 import newsBlog2 from "../../assets/images/home-3/news-blog-2.png";
@@ -60,12 +61,12 @@ const NewsBlog3 = () => {
                 <h6 className="jost font-medium text-base leading-[23px] text-Beer mb-[21px]">
                   Restaurant
                 </h6>
-                <a
-                  href="blog-details.html"
+                <Link
+                  to="blog-details.html"
                   className="block font-plus-jakarta-sans font-semibold text-[14px] lg:text-[16px] xl:text-[21px] leading-[30px] text-white"
                 >
                   Meet Success the Cale Smashing Book By Addy Osmania
-                </a>
+                </Link>
               </div>
               <div className="flex items-center justify-between px-3 md:px-[30px] pb-[33px]">
                 <p className="flex items-center justify-start gap-[7px] font-jost font-normal text-[14px] md:text-base leading-[23px] text-white">
@@ -124,12 +125,12 @@ const NewsBlog3 = () => {
                 <h6 className="jost font-medium text-[14px] lg:text-[16px] xl:text-[21px] text-Beer mb-[21px]">
                   Restaurant
                 </h6>
-                <a
-                  href="blog-details.html"
+                <Link
+                  to="blog-details.html"
                   className="block font-plus-jakarta-sans font-semibold  text-[14px] lg:text-[16px] xl:text-[21px] leading-[30px] text-white"
                 >
                   Practical Design Tips Guidelines For Beginner Designers
-                </a>
+                </Link>
               </div>
               <div className="flex items-center justify-between  px-3 md:px-[30px] pb-[34px]">
                 <p className="flex items-center justify-start gap-[7px] font-jost font-normal text-[14px] md:text-base leading-[23px] text-white">
@@ -188,12 +189,12 @@ const NewsBlog3 = () => {
                 <h6 className="jost font-medium text-base leading-[23px] text-Beer mb-[21px]">
                   Restaurant
                 </h6>
-                <a
-                  href="blog-details.html"
+                <Link
+                  to="blog-details.html"
                   className="block font-plus-jakarta-sans font-semibold text-[14px] lg:text-[16px] xl:text-[21px] leading-[30px] text-white"
                 >
                   Meet Success the Cale Smashing Book By Addy Osmania
-                </a>
+                </Link>
               </div>
               <div className="flex items-center justify-between  px-3 md:px-[30px] pb-[34px]">
                 <p className="flex items-center justify-start gap-[7px] font-jost font-normal text-[14px] md:text-base leading-[23px] text-white">

@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 import bestFood1 from "./../../assets/images/home-3/best-food-1.png";
 import bestFood2 from "./../../assets/images/home-3/best-food-2.png";
 import bestFood3 from "./../../assets/images/home-3/best-food-3.png";
@@ -67,12 +68,12 @@ const TheBestFood2 = () => {
                         </div>
                       </div>
                       <div className="content">
-                        <a
-                          href="shop-details.html"
+                        <Link
+                          to="shop-details.html"
                           className="block font-plus-jakarta-sans font-bold text-white mb-[21px] the-best-food-title"
                         >
                           Lumpia with Suace
-                        </a>
+                        </Link>
                         <p className="font-jost font-normal text-white the-best-food-desc">
                           Lorem ipsum dolor sit , consectetur adipiscing elit,
                           sed do eiusmod tempor{" "}
@@ -107,12 +108,12 @@ const TheBestFood2 = () => {
                         </div>
                       </div>
                       <div className="content">
-                        <a
-                          href="shop-details.html"
+                        <Link
+                          to="shop-details.html"
                           className="block font-plus-jakarta-sans font-bold  text-white mb-[21px] the-best-food-title"
                         >
                           Fish and Veggie
-                        </a>
+                        </Link>
                         <p className="font-jost font-normal text-white the-best-food-desc">
                           Lorem ipsum dolor sit , consectetur adipiscing elit,
                           sed do eiusmod tempor{" "}
@@ -147,12 +148,12 @@ const TheBestFood2 = () => {
                         </div>
                       </div>
                       <div className="content">
-                        <a
-                          href="shop-details.html"
+                        <Link
+                          to="shop-details.html"
                           className="block font-plus-jakarta-sans font-bold text-white mb-[21px] the-best-food-title"
                         >
                           Tofu Chili
-                        </a>
+                        </Link>
                         <p className="font-jost font-normal text-white the-best-food-desc">
                           Lorem ipsum dolor sit , consectetur adipiscing elit,
                           sed do eiusmod tempor{" "}
@@ -187,12 +188,12 @@ const TheBestFood2 = () => {
                         </div>
                       </div>
                       <div className="content">
-                        <a
-                          href="shop-details.html"
+                        <Link
+                          to="shop-details.html"
                           className="block font-plus-jakarta-sans font-bold text-white mb-[21px] the-best-food-title"
                         >
                           Egg and Cocumber
-                        </a>
+                        </Link>
                         <p className="font-jost font-normal text-white the-best-food-desc">
                           Lorem ipsum dolor sit , consectetur adipiscing elit,
                           sed do eiusmod tempor{" "}

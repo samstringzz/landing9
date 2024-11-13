@@ -14,24 +14,24 @@ const Footer = () => {
           </h4>
           <ul className="pb-10 md:pb-[110px] flex items-start justify-start flex-col gap-7">
             <li>
-              <a className="font-jost font-normal text-base leading-10 text-white hover:text-International-Orange transition-all ease-linear duration-300"
-                href="#">Potato</a>
+              <Link className="font-jost font-normal text-base leading-10 text-white hover:text-International-Orange transition-all ease-linear duration-300"
+                to="#">Potato</Link>
             </li>
             <li>
-              <a className="font-jost font-normal text-base leading-10 text-white hover:text-International-Orange transition-all ease-linear duration-300"
-                href="#">Organic Juice</a>
+              <Link className="font-jost font-normal text-base leading-10 text-white hover:text-International-Orange transition-all ease-linear duration-300"
+                to="#">Organic Juice</Link>
             </li>
             <li>
-              <a className="font-jost font-normal text-base leading-10 text-white hover:text-International-Orange transition-all ease-linear duration-300"
-                href="#">Lemon Juice</a>
+              <Link className="font-jost font-normal text-base leading-10 text-white hover:text-International-Orange transition-all ease-linear duration-300"
+                to="#">Lemon Juice</Link>
             </li>
             <li>
-              <a className="font-jost font-normal text-base leading-10 text-white hover:text-International-Orange transition-all ease-linear duration-300"
-                href="#">MuTton Tikka</a>
+              <Link className="font-jost font-normal text-base leading-10 text-white hover:text-International-Orange transition-all ease-linear duration-300"
+                to="#">MuTton Tikka</Link>
             </li>
             <li>
-              <a className="font-jost font-normal text-base leading-10 text-white hover:text-International-Orange transition-all ease-linear duration-300"
-                href="#">Seafoods</a>
+              <Link className="font-jost font-normal text-base leading-10 text-white hover:text-International-Orange transition-all ease-linear duration-300"
+                to="#">Seafoods</Link>
             </li>
           </ul>
         </div>
@@ -74,17 +74,17 @@ const Footer = () => {
             </p>
             <ul className="flex items-center justify-start gap-x-2 lg:gap-x-4 xl:gap-x-[25px]">
               <li>
-                <a className="footer-store flex items-center justify-center gap-[10px] border-[2px] border-white/10 rounded-[6px] font-Work-Sans font-semibold text-white hover:bg-International-Orange transition-all ease-linear duration-300 hover:border-International-Orange"
-                  href="#">Play Store
+                <Link className="footer-store flex items-center justify-center gap-[10px] border-[2px] border-white/10 rounded-[6px] font-Work-Sans font-semibold text-white hover:bg-International-Orange transition-all ease-linear duration-300 hover:border-International-Orange"
+                  to="#">Play Store
                   <span><svg width="14" height="15" viewBox="0 0 14 15" fill="none" xmlns="http://www.w3.org/2000/svg">
                       <path
                         d="M8.88672 7.17578L10.5273 5.53516L2.84375 1.10547L8.88672 7.17578ZM1.28516 0.75L8.28516 7.75L1.28516 14.75C0.929687 14.5859 0.683594 14.2305 0.683594 13.793L0.683594 1.73438C0.683594 1.29688 0.929688 0.941406 1.28516 0.75ZM12.9062 6.92969C13.4258 7.3125 13.4258 8.21484 12.9336 8.59766L11.293 9.52734L9.48828 7.75L11.293 6L12.9062 6.92969ZM2.84375 14.3945L8.88672 8.35156L10.5273 9.99219L2.84375 14.3945Z"
                         fill="white" />
-                    </svg> </span></a>
+                    </svg> </span></Link>
               </li>
               <li>
-                <a className="footer-store flex items-center justify-center gap-[10px] border-[2px] border-white/10 rounded-[6px] font-Work-Sans font-semibold text-white hover:bg-International-Orange transition-all ease-linear duration-300 hover:border-International-Orange"
-                  href="#">Apple Store
+                <Link className="footer-store flex items-center justify-center gap-[10px] border-[2px] border-white/10 rounded-[6px] font-Work-Sans font-semibold text-white hover:bg-International-Orange transition-all ease-linear duration-300 hover:border-International-Orange"
+                  to="#">Apple Store
                   <span>
                     <svg width="11" height="13" viewBox="0 0 11 13" fill="none" xmlns="http://www.w3.org/2000/svg">
                       <path
@@ -92,7 +92,7 @@ const Footer = () => {
                         fill="white" />
                     </svg>
                   </span>
-                </a>
+                </Link>
               </li>
             </ul>
           </div>
@@ -110,7 +110,7 @@ const Footer = () => {
             className="font-jost font-normal lg:text-[14px] xl:text-[18px] leading-[26px] text-white text-center lg:text-right">
             &copy;
             <span id="year"></span>
-            <a href="https://themeforest.net/user/website_stock">website_stock</a>
+            <Link to="https://themeforest.net/user/website_stock">website_stock</Link>
             . All Rights Reserved.
           </p>
         </div>

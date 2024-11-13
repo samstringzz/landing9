@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 import { Autoplay, Navigation } from "swiper/modules";
 import { Swiper, SwiperSlide } from "swiper/react";
 import heroBg from "./../../assets/images/home-3/hero-bg.png";
@@ -48,8 +49,8 @@ const BannerSlider2 = () => {
               hot buffalo and <br /> chicken burger
             </h1>
             <div className="flex items-center justify-center gap-x-2 md:gap-x-[27px]">
-              <a
-                href="blog-details.html"
+              <Link
+                to="blog-details.html"
                 className="btn inline-flex items-center justify-center gap-[7px] bg-Beer px-[12px] md:px-[41px] rounded-md font-jost font-medium md:font-semibold text-[12px] md:text-[16px] xl:text-[18px] lg:text-[16px] leading-[38px] xl:leading-[58px] lg:leading-[45px] text-white"
               >
                 <span className="btn__ink"></span>
@@ -68,7 +69,7 @@ const BannerSlider2 = () => {
                     />
                   </svg>
                 </span>
-              </a>
+              </Link>
               <div className="banner-icon-text flex items-center gap-1 md:gap-[18px]">
                 <div className="icon">
                   <svg
@@ -154,8 +155,8 @@ const BannerSlider2 = () => {
               hot buffalo and <br /> chicken burger
             </h1>
             <div className="flex items-center justify-center gap-x-2 md:gap-x-[27px]">
-              <a
-                href="blog-details.html"
+              <Link
+                to="blog-details.html"
                 className="btn inline-flex items-center justify-center gap-[7px] bg-Beer px-[12px] md:px-[41px] rounded-md font-jost font-medium md:font-semibold text-[12px] md:text-[16px] xl:text-[18px] lg:text-[16px] leading-[38px] xl:leading-[58px] lg:leading-[45px] text-white"
               >
                 <span className="btn__ink"></span>
@@ -174,7 +175,7 @@ const BannerSlider2 = () => {
                     />
                   </svg>
                 </span>
-              </a>
+              </Link>
               <div className="banner-icon-text flex items-center gap-1 md:gap-[18px]">
                 <div className="icon">
                   <svg

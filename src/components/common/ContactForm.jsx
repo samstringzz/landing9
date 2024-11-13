@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 
 const ContactForm = () => {
   return (
@@ -77,7 +78,7 @@ const ContactForm = () => {
                 </select>
               </div>
               <div className="col-span-12">
-                <a
+                <Link
                   to="#"
                   className="btn inline-flex items-center justify-center gap-[7px] font-jost font-medium text-[14px] md:text-[18px] leading-[26px] bg-white text-International-Orange py-[8px] md:py-[22.5px] px-[20px] md:px-[31px] mt-[26px] rounded-md"
                 >
@@ -97,7 +98,7 @@ const ContactForm = () => {
                       />
                     </svg>
                   </span>
-                </a>
+                </Link>
               </div>
             </div>
           </form>

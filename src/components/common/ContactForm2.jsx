@@ -1,6 +1,7 @@
 import React, { useState } from "react";
 import DatePicker from 'react-datepicker';
 import "react-datepicker/dist/react-datepicker.css";
+import { Link } from "react-router-dom";
 
 const ContactForm2 = () => {
   const [startDate, setStartDate] = useState(new Date());
@@ -12,8 +13,8 @@ const ContactForm2 = () => {
           <div className="row-start-1">
             <div className="px-5 lg:px-[41px] py-2 md:py-8 lg:py-[62px] bg-Beer max-w-[150px] lg:max-w-[214px] min-h-[150px] md:min-h-[250px] lg:min-h-[355px] w-full border-[2px] rounded-t-[120px] text-center">
               <div className="play-btn flex items-center justify-center">
-                <a
-                  href="https://www.youtube.com/watch?v=pGbIOC83-So"
+                <Link
+                  to="https://www.youtube.com/watch?v=pGbIOC83-So"
                   className="popup-video relative mt-4 lg:mt-0 w-[30px] lg:w-[65px] h-[30px] lg:h-[65px] bg-white rounded-full flex items-center justify-center z-10"
                   data-abc="true"
                 >
@@ -29,7 +30,7 @@ const ContactForm2 = () => {
                       fill="#FB9015"
                     ></path>
                   </svg>
-                </a>
+                </Link>
               </div>
             </div>
           </div>
@@ -101,8 +102,8 @@ const ContactForm2 = () => {
                   </select>
                 </div>
                 <div className="col-span-12">
-                  <a
-                    href="#"
+                  <Link
+                    to="#"
                     aria-label="Submit"
                     className="btn inline-flex items-center justify-center gap-[7px] font-jost font-medium text-[14px] md:text-[18px] leading-[26px] bg-white text-International-Orange py-[8px] md:py-[22.5px] px-[20px] md:px-[31px] mt-[26px] rounded-md"
                   >
@@ -122,7 +123,7 @@ const ContactForm2 = () => {
                         />
                       </svg>
                     </span>
-                  </a>
+                  </Link>
                 </div>
               </div>
             </form>
