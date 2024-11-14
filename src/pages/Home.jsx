@@ -10,6 +10,7 @@ import NewsBlog from "../components/common/NewsBlog";
 import OurResturent from "../components/common/OurResturent";
 import SectionGap from "../components/common/SectionGap";
 import TheBestFood from "../components/common/TheBestFood";
+import { newsBlogData } from "../components/data/newsBlogData";
 
 const Home = () => {
   return (
@@ -62,7 +63,7 @@ const Home = () => {
       {/* customer-feedback */}
 
       {/* news and blogs */}
-      <NewsBlog />
+      <NewsBlog data={newsBlogData}/>
       {/* news and blogs */}
     </>
   );

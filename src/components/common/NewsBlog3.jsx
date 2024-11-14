@@ -9,7 +9,7 @@ import MarqueeSlider from "./MarqueeSlider";
 const NewsBlog3 = () => {
   return (
     <>
-      <div className="news-blog bg-texture bg-no-repeat cover bg-center py-[70px] md:pt-[140px] md:pb-0 relative fade-in  overflow-hidden">
+      <div className="news-blog bg-texture bg-no-repeat bg-cover bg-center py-[70px] md:pt-[140px] md:pb-0 relative fade-in  overflow-hidden">
         <div className="img absolute top-0 left-0">
           <img
             className="w-full h-full scale-x-[-1]"

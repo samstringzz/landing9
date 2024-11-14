@@ -716,6 +716,11 @@ table {
   animation-fill-mode: forwards;
 }
 
+/* common css */
+.bg-cover {
+  background-size: cover;
+}
+
 @-webkit-keyframes ripple-effect {
   0% {
     transform: scale(0);

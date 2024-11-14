@@ -1,10 +1,6 @@
 import React from "react";
 import { Link } from "react-router-dom";
 import { theBestFood } from "../data/theBestFoodData";
-import theBestFood1 from "./../../assets/images/home-1/best-food-1.png";
-import theBestFood2 from "./../../assets/images/home-1/best-food-2.png";
-import theBestFood3 from "./../../assets/images/home-1/best-food-3.png";
-import theBestFood4 from "./../../assets/images/home-1/best-food-4.png";
 
 const TheBestFood = () => {
   return (
@@ -57,7 +53,7 @@ const TheBestFood = () => {
                             />
                           </div>
                           <div className="price absolute top-[3rem] -right-[1.2em] the-best-food-price rounded-full bg-International-Orange flex items-center justify-center font-inter font-bold text-white">
-                            ${item.price}
+                            {item.price}
                           </div>
                         </div>
                         <div className="content">
