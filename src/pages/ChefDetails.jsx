@@ -1,6 +1,66 @@
+import gsap from "gsap";
+import { useEffect } from "react";
 import { Link } from "react-router-dom";
+import img7 from "./../assets/images/About-Us/meet-our-exclusive-7.png";
 
 const ChefDetails = () => {
+  useEffect(() => {
+    const progressBars = document.querySelectorAll('.progress-bar');
+
+    const animateProgressBar = (progressBar) => {
+      const percentage = progressBar.getAttribute('data-percentage');
+      const progressContent = progressBar.querySelector('.progress-content');
+      const progressNumberMark = progressBar.querySelector(
+        '.progress-number-mark'
+      );
+      const percentText = progressNumberMark.querySelector('.percent');
+
+      if (!percentage || !progressContent || !progressNumberMark || !percentText) return;
+
+      // Animate the width of the progress bar
+      gsap.to(progressContent, {
+        width: percentage,
+        duration: 2,
+      });
+
+      // Animate the position and text of the number mark
+      gsap.to(progressNumberMark, {
+        left: percentage,
+        duration: 2,
+        onUpdate: function () {
+          const currentWidth = parseFloat(
+            gsap.getProperty(progressContent, 'width'));
+          const totalWidth = parseFloat(
+            gsap.getProperty(progressBar, 'offsetWidth'));
+          const progress = Math.round((currentWidth / totalWidth) * 100);
+          percentText.innerHTML = progress + '%';
+        },
+      });
+
+      // Ensure the progress number mark is visible
+      progressNumberMark.classList.remove('hidden');
+    };
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            animateProgressBar(entry.target);
+            observer.unobserve(entry.target); // Stop observing once animated
+          }
+        });
+      },
+      { threshold: 0.5 }
+    );
+
+    progressBars.forEach((progressBar) => observer.observe(progressBar));
+
+    // Cleanup observer on unmount
+    return () => {
+      observer.disconnect();
+    };
+  }, []);
+
   return (
     <>
       {/* <!-- chef details --> */}
@@ -11,7 +71,7 @@ const ChefDetails = () => {
               <div className="wow overlay-anim zoom-effect overflow-hidden">
                 <img
                   className="w-full h-full"
-                  src="./assets/images/About-Us/meet-our-exclusive-7.png"
+                  src={img7}
                   alt=""
                 />
               </div>

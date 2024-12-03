@@ -1,4 +1,14 @@
+import { Link } from "react-router-dom";
+import meetOurExclusive5 from "../assets/images/About-Us/meet-our-exclusive-5.png";
+import meetOurExclusive6 from "../assets/images/About-Us/meet-our-exclusive-6.png";
+import meetOurExclusive7 from "../assets/images/About-Us/meet-our-exclusive-7.png";
+import meetOurExclusive8 from "../assets/images/About-Us/meet-our-exclusive-8.png";
 import heroBg from "../assets/images/blog-details/hero-bg.png";
+import meetOurExclusive1 from "../assets/images/home-1/meet-our-exclusive-1.png";
+import meetOurExclusive2 from "../assets/images/home-1/meet-our-exclusive-2.png";
+import meetOurExclusive3 from "../assets/images/home-1/meet-our-exclusive-3.png";
+import meetOurExclusive4 from "../assets/images/home-1/meet-our-exclusive-4.png";
+import shape from "../assets/images/shape.png";
 import SubPageBanner from "../components/banner/SubPageBanner";
 
 const MeetTheChef = () => {
@@ -9,7 +19,7 @@ const MeetTheChef = () => {
       {/* <!-- meet our exclusive --> */}
       <div className="meet-our-exclusive bg-texture bg-no-repeat bg-cover bg-center py-[70px] md:pt-[135px] md:pb-[139px] relative fade-in overflow-hidden">
         <div className="img-2 absolute -bottom-[16rem] left-0 -z-10">
-          <img src="./assets/images/shape.png" alt="" />
+          <img src={shape} alt="" />
         </div>
         <div className="container">
           <div className="grid grid-cols-12 gap-6">
@@ -43,7 +53,7 @@ const MeetTheChef = () => {
               <div className="img max-h-[290px] md:max-h-[300px] xl:max-h-[354px] w-full h-full mb-[25px] relative wow overlay-anim zoom-effect overflow-hidden">
                 <img
                   className="w-full h-full"
-                  src="./assets/images/home-1/meet-our-exclusive-1.png"
+                  src={meetOurExclusive1}
                   alt=""
                 />
                 <ul className="absolute bottom-0 right-0 social-icon hidden social-links">
@@ -96,7 +106,7 @@ const MeetTheChef = () => {
               <div className="flex items-center justify-between">
                 <div>
                   <Link
-                    to="the-chef-single.html"
+                    to="/the-chef-single"
                     className="block font-plus-jakarta-sans font-semibold text-white meet-our-master-teams-name"
                   >
                     Jimmie K. Cryer
@@ -131,7 +141,7 @@ const MeetTheChef = () => {
               <div className="img max-h-[290px] md:max-h-[300px] xl:max-h-[354px] w-full h-full mb-[25px] relative wow overlay-anim zoom-effect overflow-hidden">
                 <img
                   className="w-full h-full"
-                  src="./assets/images/home-1/meet-our-exclusive-2.png"
+                  src={meetOurExclusive2}
                   alt=""
                 />
                 <ul className="absolute bottom-0 right-0 social-icon hidden social-links">
@@ -184,7 +194,7 @@ const MeetTheChef = () => {
               <div className="flex items-center justify-between">
                 <div>
                   <Link
-                    to="the-chef-single.html"
+                    to="/the-chef-single"
                     className="block font-plus-jakarta-sans font-semibold text-white meet-our-master-teams-name"
                   >
                     Keneth Conroy
@@ -219,7 +229,7 @@ const MeetTheChef = () => {
               <div className="img max-h-[290px] md:max-h-[300px] xl:max-h-[354px] w-full h-full mb-[25px] relative wow overlay-anim zoom-effect overflow-hidden">
                 <img
                   className="w-full h-full"
-                  src="./assets/images/home-1/meet-our-exclusive-3.png"
+                  src={meetOurExclusive3}
                   alt=""
                 />
                 <ul className="absolute bottom-0 right-0 social-icon hidden social-links">
@@ -272,7 +282,7 @@ const MeetTheChef = () => {
               <div className="flex items-center justify-between">
                 <div>
                   <Link
-                    to="the-chef-single.html"
+                    to="/the-chef-single"
                     className="block font-plus-jakarta-sans font-semibold meet-our-master-teams-name text-white"
                   >
                     Antony Taylor
@@ -307,7 +317,7 @@ const MeetTheChef = () => {
               <div className="img max-h-[290px] md:max-h-[300px] xl:max-h-[354px] w-full h-full mb-[25px] relative wow overlay-anim zoom-effect overflow-hidden">
                 <img
                   className="w-full h-full"
-                  src="./assets/images/home-1/meet-our-exclusive-4.png"
+                  src={meetOurExclusive4}
                   alt=""
                 />
                 <ul className="absolute bottom-0 right-0 social-icon hidden social-links">
@@ -360,7 +370,7 @@ const MeetTheChef = () => {
               <div className="flex items-center justify-between">
                 <div>
                   <Link
-                    to="the-chef-single.html"
+                    to="/the-chef-single"
                     className="block font-plus-jakarta-sans font-semibold meet-our-master-teams-name text-white"
                   >
                     Jame Radley
@@ -395,7 +405,7 @@ const MeetTheChef = () => {
               <div className="img max-h-[290px] md:max-h-[300px] xl:max-h-[354px] w-full h-full mb-[25px] relative wow overlay-anim zoom-effect overflow-hidden">
                 <img
                   className="w-full h-full"
-                  src="./assets/images/About-Us/meet-our-exclusive-5.png"
+                  src={meetOurExclusive5}
                   alt=""
                 />
                 <ul className="absolute bottom-0 right-0 social-icon hidden social-links">
@@ -448,7 +458,7 @@ const MeetTheChef = () => {
               <div className="flex items-center justify-between">
                 <div>
                   <Link
-                    to="the-chef-single.html"
+                    to="/the-chef-single"
                     className="block font-plus-jakarta-sans font-semibold text-white meet-our-master-teams-name"
                   >
                     Jimmie K. Cryer
@@ -483,7 +493,7 @@ const MeetTheChef = () => {
               <div className="img max-h-[290px] md:max-h-[300px] xl:max-h-[354px] w-full h-full mb-[25px] relative wow overlay-anim zoom-effect overflow-hidden">
                 <img
                   className="w-full h-full"
-                  src="./assets/images/About-Us/meet-our-exclusive-6.png"
+                  src={meetOurExclusive6}
                   alt=""
                 />
                 <ul className="absolute bottom-0 right-0 social-icon hidden social-links">
@@ -536,7 +546,7 @@ const MeetTheChef = () => {
               <div className="flex items-center justify-between">
                 <div>
                   <Link
-                    to="the-chef-single.html"
+                    to="/the-chef-single"
                     className="block font-plus-jakarta-sans font-semibold text-white meet-our-master-teams-name"
                   >
                     Keneth Conroy
@@ -571,7 +581,7 @@ const MeetTheChef = () => {
               <div className="img max-h-[290px] md:max-h-[300px] xl:max-h-[354px] w-full h-full mb-[25px] relative wow overlay-anim zoom-effect overflow-hidden">
                 <img
                   className="w-full h-full"
-                  src="./assets/images/About-Us/meet-our-exclusive-7.png"
+                  src={meetOurExclusive7}
                   alt=""
                 />
                 <ul className="absolute bottom-0 right-0 social-icon hidden social-links">
@@ -624,7 +634,7 @@ const MeetTheChef = () => {
               <div className="flex items-center justify-between">
                 <div>
                   <Link
-                    to="the-chef-single.html"
+                    to="/the-chef-single"
                     className="block font-plus-jakarta-sans font-semibold meet-our-master-teams-name text-white"
                   >
                     Antony Taylor
@@ -659,7 +669,7 @@ const MeetTheChef = () => {
               <div className="img max-h-[290px] md:max-h-[300px] xl:max-h-[354px] w-full h-full mb-[25px] relative wow overlay-anim zoom-effect overflow-hidden">
                 <img
                   className="w-full h-full"
-                  src="./assets/images/About-Us/meet-our-exclusive-8.png"
+                  src={meetOurExclusive8}
                   alt=""
                 />
                 <ul className="absolute bottom-0 right-0 social-icon hidden social-links">
@@ -712,7 +722,7 @@ const MeetTheChef = () => {
               <div className="flex items-center justify-between">
                 <div>
                   <Link
-                    to="the-chef-single.html"
+                    to="/the-chef-single"
                     className="block font-plus-jakarta-sans font-semibold meet-our-master-teams-name text-white"
                   >
                     Jame Radley
