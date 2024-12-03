@@ -1,6 +1,36 @@
+import { useState } from "react";
 import { Link } from "react-router-dom";
+import star from "./../assets/images/shop-details/full-star.png";
+import shopDetails1 from "./../assets/images/shop-details/shop-details-1.png";
 
 const ShopDetails = () => {
+  const [value, setValue] = useState(1); // Default value set to 1
+  const [activeTab, setActiveTab] = useState("description");
+  const minValue = 1; // Minimum value allowed, can be adjusted dynamically
+
+  const increment = () => {
+    setValue((prev) => prev + 1);
+  };
+
+  const decrement = () => {
+    setValue((prev) => (prev > minValue ? prev - 1 : prev));
+  };
+
+  const handleInputChange = (e) => {
+    const newValue = parseInt(e.target.value, 10);
+
+    // Ensure only valid numbers greater than or equal to `minValue` are accepted
+    if (!isNaN(newValue) && newValue >= minValue) {
+      setValue(newValue);
+    } else if (e.target.value === "") {
+      setValue(minValue);
+    }
+  };
+
+  const handleTabClick = (tabId) => {
+    setActiveTab(tabId);
+  };
+
   return (
     <>
       {/* <!-- shop-details --> */}
@@ -9,11 +39,7 @@ const ShopDetails = () => {
           <div className="grid grid-cols-12 gap-4">
             <div className="col-span-12 lg:col-span-6">
               <div className="img wow overlay-anim zoom-effect overflow-hidden">
-                <img
-                  className="w-full h-full"
-                  src="./assets/images/shop-details/shop-details-1.png"
-                  alt=""
-                />
+                <img className="w-full h-full" src={shopDetails1} alt="" />
               </div>
             </div>
             <div className="col-span-12 lg:col-span-6">
@@ -22,41 +48,14 @@ const ShopDetails = () => {
               </h2>
               <div className="flex items-center justify-start gap-[18px] mb-[11px]">
                 <ul className="flex items-center justify-start gap-1">
-                  <li className="w-5 h-5 flex items-center justify-center text-white">
-                    <img
-                      className="w-full h-full"
-                      src="./assets/images/shop-details/full-star.png"
-                      alt=""
-                    />
-                  </li>
-                  <li className="w-5 h-5 flex items-center justify-center text-white">
-                    <img
-                      className="w-full h-full"
-                      src="./assets/images/shop-details/full-star.png"
-                      alt=""
-                    />
-                  </li>
-                  <li className="w-5 h-5 flex items-center justify-center text-white">
-                    <img
-                      className="w-full h-full"
-                      src="./assets/images/shop-details/full-star.png"
-                      alt=""
-                    />
-                  </li>
-                  <li className="w-5 h-5 flex items-center justify-center text-white">
-                    <img
-                      className="w-full h-full"
-                      src="./assets/images/shop-details/full-star.png"
-                      alt=""
-                    />
-                  </li>
-                  <li className="w-5 h-5 flex items-center justify-center text-white">
-                    <img
-                      className="w-full h-full"
-                      src="./assets/images/shop-details/half-star.png"
-                      alt=""
-                    />
-                  </li>
+                  {[...Array(5)].map((i) => (
+                    <li
+                      key={i}
+                      className="w-5 h-5 flex items-center justify-center text-white"
+                    >
+                      <img className="w-full h-full" src={star} alt="" />
+                    </li>
+                  ))}
                 </ul>
                 <p className="font-jost font-normal text-[20px] leading-[28px] text-white">
                   (<span>0</span> customer review)
@@ -77,19 +76,18 @@ const ShopDetails = () => {
                     <input
                       type="text"
                       id="bedrooms-input"
-                      data-input-counter
-                      data-input-counter-min="1"
                       aria-describedby="helper-text-explanation"
                       className="bg-transparent w-full border-0 font-josefinsans font-medium text-[22px] leading-[27px] text-white"
                       placeholder=""
-                      value="1"
+                      value={value}
+                      onChange={handleInputChange}
                       required
                     />
                     <div className="flex flex-col gap-3">
                       <button
                         type="button"
                         id="increment-button"
-                        data-input-counter-increment="bedrooms-input"
+                        onClick={increment}
                         className=""
                       >
                         <svg
@@ -110,6 +108,7 @@ const ShopDetails = () => {
                       </button>
                       <button
                         type="button"
+                        onClick={decrement}
                         id="decrement-button"
                         data-input-counter-decrement="bedrooms-input"
                         className=""
@@ -180,26 +179,32 @@ const ShopDetails = () => {
                 >
                   <li role="presentation">
                     <button
-                      className="inline-block font-jost font-medium text-[15px] leading-[11px] text-white hover:!text-International-Orange"
-                      id="description-tab"
-                      data-tabs-target="#description"
+                      className={`inline-block font-jost font-medium text-[15px] leading-[11px] ${
+                        activeTab === "description"
+                          ? "text-International-Orange"
+                          : "text-white hover:!text-International-Orange"
+                      }`}
+                      onClick={() => handleTabClick("description")}
                       type="button"
                       role="tab"
                       aria-controls="description"
-                      aria-selected="false"
+                      aria-selected={activeTab === "description"}
                     >
                       Description
                     </button>
                   </li>
                   <li role="presentation">
                     <button
-                      className="inline-block font-jost font-medium text-[15px] leading-[11px] text-white hover:!text-International-Orange"
-                      id="reviews-tab"
-                      data-tabs-target="#reviews"
+                      className={`inline-block font-jost font-medium text-[15px] leading-[11px] ${
+                        activeTab === "reviews"
+                          ? "text-International-Orange"
+                          : "text-white hover:!text-International-Orange"
+                      }`}
+                      onClick={() => handleTabClick("reviews")}
                       type="button"
                       role="tab"
                       aria-controls="reviews"
-                      aria-selected="false"
+                      aria-selected={activeTab === "reviews"}
                     >
                       Reviews (0)
                     </button>
@@ -208,50 +213,50 @@ const ShopDetails = () => {
                 <p className="border-b border-dashed border-International-Orange relative after:absolute after:top-1/2 after:-translate-y-1/2 after:left-0 after:w-[7px] after:h-[7px] after:bg-International-Orange after:rounded-full before:absolute before:top-1/2 before:-translate-y-1/2 before:right-0 before:w-[7px] before:h-[7px] before:bg-International-Orange before:rounded-full mb-[31px]"></p>
               </div>
               <div id="default-tab-content">
-                <div
-                  className="hidden"
-                  id="description"
-                  role="tabpanel"
-                  aria-labelledby="description-tab"
-                >
-                  <h2 className="font-plus-jakarta-sans font-semibold text-[25px] md:text-[40px] leading-[43px] text-white mb-[19px]">
-                    Description
-                  </h2>
-                  <p className="font-jost font-normal text-[18px] md:text-[20px] leading-[25px] text-white">
-                    Progressively maintain extensive infomediaries via
-                    extensible niches. Dramatically disseminate standardized
-                    metrics resource leveling processes. Objectively pursue
-                    diverse catalysts for change for interoperable
-                    meta-services.Proactively fabricate one-to-one materials
-                    effective e-business. Completely synergize scalable
-                    e-commerce rather than high standards in e-services.
-                    Assertively iterate resource maximizing products
-                    leading-edge intellectual capitaligh standards in
-                    e-services.
-                  </p>
-                </div>
-                <div
-                  className="hidden"
-                  id="reviews"
-                  role="tabpanel"
-                  aria-labelledby="reviews-tab"
-                >
-                  <h2 className="font-plus-jakarta-sans font-semibold text-[25px] md:text-[40px] leading-[43px] text-white mb-[19px]">
-                    Reviews
-                  </h2>
-                  <p className="font-jost font-normal text-[18px] md:text-[20px] leading-[25px] text-white">
-                    Progressively maintain extensive infomediaries via
-                    extensible niches. Dramatically disseminate standardized
-                    metrics resource leveling processes. Objectively pursue
-                    diverse catalysts for change for interoperable
-                    meta-services.Proactively fabricate one-to-one materials
-                    effective e-business. Completely synergize scalable
-                    e-commerce rather than high standards in e-services.
-                    Assertively iterate resource maximizing products
-                    leading-edge intellectual capitaligh standards in
-                    e-services.
-                  </p>
-                </div>
+                {activeTab === "description" && (
+                  <div
+                    id="description"
+                    role="tabpanel"
+                    aria-labelledby="description-tab"
+                  >
+                    <h2 className="font-plus-jakarta-sans font-semibold text-[25px] md:text-[40px] leading-[43px] text-white mb-[19px]">
+                      Description
+                    </h2>
+                    <p className="font-jost font-normal text-[18px] md:text-[20px] leading-[25px] text-white">
+                      Progressively maintain extensive infomediaries via
+                      extensible niches. Dramatically disseminate standardized
+                      metrics resource leveling processes. Objectively pursue
+                      diverse catalysts for change for interoperable
+                      meta-services. Proactively fabricate one-to-one materials
+                      effective e-business. Completely synergize scalable
+                      e-commerce rather than high standards in e-services.
+                      Assertively iterate resource-maximizing products
+                      leading-edge intellectual capital.
+                    </p>
+                  </div>
+                )}
+                {activeTab === "reviews" && (
+                  <div
+                    id="reviews"
+                    role="tabpanel"
+                    aria-labelledby="reviews-tab"
+                  >
+                    <h2 className="font-plus-jakarta-sans font-semibold text-[25px] md:text-[40px] leading-[43px] text-white mb-[19px]">
+                      Reviews
+                    </h2>
+                    <p className="font-jost font-normal text-[18px] md:text-[20px] leading-[25px] text-white">
+                      Progressively maintain extensive infomediaries via
+                      extensible niches. Dramatically disseminate standardized
+                      metrics resource leveling processes. Objectively pursue
+                      diverse catalysts for change for interoperable
+                      meta-services. Proactively fabricate one-to-one materials
+                      effective e-business. Completely synergize scalable
+                      e-commerce rather than high standards in e-services.
+                      Assertively iterate resource-maximizing products
+                      leading-edge intellectual capital.
+                    </p>
+                  </div>
+                )}
               </div>
             </div>
           </div>

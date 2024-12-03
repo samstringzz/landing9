@@ -1,4 +1,14 @@
 import React from "react";
+import { Link } from "react-router-dom";
+import bestFood5 from "./../assets/images/About-Us/best-food-5.png";
+import bestFood6 from "./../assets/images/About-Us/best-food-6.png";
+import bestFood7 from "./../assets/images/About-Us/best-food-7.png";
+import bestFood8 from "./../assets/images/About-Us/best-food-8.png";
+import bestFood1 from "./../assets/images/home-1/best-food-1.png";
+import bestFood2 from "./../assets/images/home-1/best-food-2.png";
+import bestFood3 from "./../assets/images/home-1/best-food-3.png";
+import bestFood4 from "./../assets/images/home-1/best-food-4.png";
+import shape from "./../assets/images/shape.png";
 
 const Shop = () => {
   return (
@@ -6,7 +16,7 @@ const Shop = () => {
       {/* <!-- the-best-food --> */}
       <div className="the-best-food py-[70px] md:pt-[135px] md:pb-[139px] relative fade-in overflow-hidden">
         <div className="img-2 absolute -bottom-[16rem] left-0 -z-10">
-          <img src="./assets/images/shape.png" alt="" />
+          <img src={shape} alt="" />
         </div>
         <div className="container">
           <div className="grid grid-cols-12">
@@ -49,7 +59,7 @@ const Shop = () => {
                       >
                         <img
                           className="w-full h-full"
-                          src="./assets/images/home-1/best-food-1.png"
+                          src={bestFood1}
                           alt=""
                         />
                       </div>
@@ -63,7 +73,7 @@ const Shop = () => {
                     </div>
                     <div className="content">
                       <Link
-                        to="shop-details.html"
+                        to="/shop-details"
                         className="block the-best-food-title font-plus-jakarta-sans font-bold text-white"
                       >
                         Lumpia with Suace
@@ -89,7 +99,7 @@ const Shop = () => {
                       >
                         <img
                           className="w-full h-full"
-                          src="./assets/images/home-1/best-food-2.png"
+                          src={bestFood2}
                           alt=""
                         />
                       </div>
@@ -103,7 +113,7 @@ const Shop = () => {
                     </div>
                     <div className="content">
                       <Link
-                        to="shop-details.html"
+                        to="/shop-details"
                         className="block the-best-food-title font-plus-jakarta-sans font-bold text-white"
                       >
                         Fish and Veggie
@@ -129,7 +139,7 @@ const Shop = () => {
                       >
                         <img
                           className="w-full h-full"
-                          src="./assets/images/home-1/best-food-3.png"
+                          src={bestFood3}
                           alt=""
                         />
                       </div>
@@ -143,7 +153,7 @@ const Shop = () => {
                     </div>
                     <div className="content">
                       <Link
-                        to="shop-details.html"
+                        to="/shop-details"
                         className="block the-best-food-title font-plus-jakarta-sans font-bold text-white mb-[21px]"
                       >
                         Tofu Chili
@@ -169,7 +179,7 @@ const Shop = () => {
                       >
                         <img
                           className="w-full h-full"
-                          src="./assets/images/home-1/best-food-4.png"
+                          src={bestFood4}
                           alt=""
                         />
                       </div>
@@ -183,7 +193,7 @@ const Shop = () => {
                     </div>
                     <div className="content">
                       <Link
-                        to="shop-details.html"
+                        to="/shop-details"
                         className="block the-best-food-title font-plus-jakarta-sans font-bold text-white"
                       >
                         Egg and Cocumber
@@ -209,7 +219,7 @@ const Shop = () => {
                       >
                         <img
                           className="w-full h-full"
-                          src="./assets/images/About-Us/best-food-5.png"
+                          src={bestFood5}
                           alt=""
                         />
                       </div>
@@ -223,7 +233,7 @@ const Shop = () => {
                     </div>
                     <div className="content">
                       <Link
-                        to="shop-details.html"
+                        to="/shop-details"
                         className="block the-best-food-title font-plus-jakarta-sans font-bold text-white"
                       >
                         Lumpia with Suace
@@ -249,7 +259,7 @@ const Shop = () => {
                       >
                         <img
                           className="w-full h-full"
-                          src="./assets/images/About-Us/best-food-6.png"
+                          src={bestFood6}
                           alt=""
                         />
                       </div>
@@ -263,7 +273,7 @@ const Shop = () => {
                     </div>
                     <div className="content">
                       <Link
-                        to="shop-details.html"
+                        to="/shop-details"
                         className="block the-best-food-title font-plus-jakarta-sans font-bold text-white"
                       >
                         Fish and Veggie
@@ -289,7 +299,7 @@ const Shop = () => {
                       >
                         <img
                           className="w-full h-full"
-                          src="./assets/images/About-Us/best-food-7.png"
+                          src={bestFood7}
                           alt=""
                         />
                       </div>
@@ -303,7 +313,7 @@ const Shop = () => {
                     </div>
                     <div className="content">
                       <Link
-                        to="shop-details.html"
+                        to="/shop-details"
                         className="block the-best-food-title font-plus-jakarta-sans font-bold text-white mb-[21px]"
                       >
                         Tofu Chili
@@ -329,7 +339,7 @@ const Shop = () => {
                       >
                         <img
                           className="w-full h-full"
-                          src="./assets/images/About-Us/best-food-8.png"
+                          src={bestFood8}
                           alt=""
                         />
                       </div>
@@ -343,7 +353,7 @@ const Shop = () => {
                     </div>
                     <div className="content">
                       <Link
-                        to="shop-details.html"
+                        to="/shop-details"
                         className="block the-best-food-title font-plus-jakarta-sans font-bold text-white"
                       >
                         Egg and Cocumber

@@ -1,6 +1,6 @@
 import React, { useState } from "react";
-// import faqImage1 from './assets/images/home-2/faq-1.png';
-// import faqImage2 from './assets/images/home-2/faq-2.png';
+import faq1 from "./../assets/images/home-2/faq-1.png";
+import faq2 from "./../assets/images/home-2/faq-2.png";
 
 const Faq = () => {
   const [selected, setSelected] = useState(1);
@@ -98,7 +98,7 @@ const Faq = () => {
                 >
                   <img
                     className="w-full h-full"
-                    src={"faqImage1"}
+                    src={faq1}
                     alt="FAQ 1"
                   />
                 </div>
@@ -114,7 +114,7 @@ const Faq = () => {
                 >
                   <img
                     className="w-full h-full p-1 md:p-[10px] rounded-[20px]"
-                    src={"faqImage2"}
+                    src={faq2}
                     alt="FAQ 2"
                   />
                 </div>
