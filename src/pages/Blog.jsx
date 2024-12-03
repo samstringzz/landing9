@@ -1,7 +1,14 @@
+import { useState } from "react";
+import ModalVideo from "react-modal-video";
+import "react-modal-video/css/modal-video.css";
 import { Link } from "react-router-dom";
 import NewsBlog3 from "../components/common/NewsBlog3";
+import blogStandard1 from "./../assets/images/blog-standard/blog-standard-1.png";
+import blogStandard2 from "./../assets/images/blog-standard/blog-standard-2.png";
+import blogStandard3 from "./../assets/images/blog-standard/blog-standard-3.png";
 
 const Blog = () => {
+  const [isOpen, setIsOpen] = useState(false);
   return (
     <>
       {/* <!-- blog details --> */}
@@ -53,12 +60,11 @@ const Blog = () => {
                   <div className="img relative mb-[29px] wow overlay-anim zoom-effect overflow-hidden">
                     <img
                       className="w-full h-full"
-                      src="./assets/images/blog-standard/blog-standard-1.png"
+                      src={blogStandard1}
                       alt=""
                     />
-                    <Link
-                      to="https://www.youtube.com/watch?v=pGbIOC83-So"
-                      className="play-btn popup-video before:hidden absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2"
+                    <span onClick={() => setIsOpen(true)}
+                      className="cursor-pointer play-btn popup-video before:hidden absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2"
                     >
                       <svg
                         width="112"
@@ -97,7 +103,7 @@ const Blog = () => {
                           </clipPath>
                         </defs>
                       </svg>
-                    </Link>
+                    </span>
                   </div>
                   <span className="publish-by-date flex items-center justify-start font-jost font-normal text-[17px] leading-[26px] text-white mb-[11px]">
                     By Admin / 17 Aug 2024 / Digital
@@ -115,7 +121,7 @@ const Blog = () => {
                     international business.
                   </p>
                   <Link
-                    to="blog-details.html"
+                    to="/blog-details"
                     className="btn inline-flex items-center justify-center gap-x-[7px] font-jost font-normal leading-[40px] md:leading-[56px] text-[14px] md:text-[14px] text-white bg-International-Orange px-[12px] lg:px-[41px] rounded-md"
                     data-abc="true"
                   >
@@ -141,7 +147,7 @@ const Blog = () => {
                   <div className="img overflow-hidden mb-[25px] wow overlay-anim zoom-effect">
                     <img
                       className="w-full h-full"
-                      src="./assets/images/blog-standard/blog-standard-2.png"
+                      src={blogStandard2}
                       alt=""
                     />
                   </div>
@@ -160,7 +166,7 @@ const Blog = () => {
                     international business.
                   </p>
                   <Link
-                    to="blog-details.html"
+                    to="/blog-details"
                     className="btn inline-flex items-center justify-center gap-x-[7px] font-jost font-normal leading-[40px] md:leading-[56px] text-[14px] md:text-[14px] text-white bg-International-Orange px-[12px] lg:px-[41px] rounded-md"
                     data-abc="true"
                   >
@@ -185,7 +191,7 @@ const Blog = () => {
                 <div className="service-1 mb-10">
                   <div className="img mb-[25px] wow overlay-anim zoom-effect overflow-hidden">
                     <img
-                      src="./assets/images/blog-standard/blog-standard-3.png"
+                      src={blogStandard3}
                       alt=""
                     />
                   </div>
@@ -203,7 +209,7 @@ const Blog = () => {
                     master-builder of human happiness. In a free hour...
                   </p>
                   <Link
-                    to="blog-details.html"
+                    to="/blog-details"
                     className="btn inline-flex items-center justify-center gap-x-[7px] font-jost font-normal leading-[40px] md:leading-[56px] text-[14px] md:text-[14px] text-white bg-International-Orange px-[12px] lg:px-[41px] rounded-md"
                     data-abc="true"
                   >
@@ -717,6 +723,13 @@ const Blog = () => {
       {/* news & blog */}
       <NewsBlog3 />
       {/* news & blog */}
+      {/* ModalVideo Component */}
+      <ModalVideo
+        channel="youtube"
+        isOpen={isOpen}
+        videoId="pGbIOC83-So" // YouTube video ID
+        onClose={() => setIsOpen(false)}
+      />
     </>
   );
 };

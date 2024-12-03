@@ -1,3 +1,12 @@
+import { Link } from "react-router-dom";
+import newsBlog4 from "./../assets/images/About-Us/news-blog-4.png";
+import newsBlog5 from "./../assets/images/About-Us/news-blog-5.png";
+import newsBlog6 from "./../assets/images/About-Us/news-blog-6.png";
+import newsBlog1 from "./../assets/images/home-1/news-blog-1.png";
+import newsBlog2 from "./../assets/images/home-1/news-blog-2.png";
+import newsBlog3 from "./../assets/images/home-1/news-blog-3.png";
+import shape from "./../assets/images/shape.png";
+
 const BlogGrid = () => {
   return (
     <>
@@ -5,7 +14,7 @@ const BlogGrid = () => {
       <div className="news-blog bg-texture bg-no-repeat bg-cover bg-center fade-in overflow-hidden">
         <div className="pt-[70px] md:pt-[140px] relative">
           <div className="img-2 absolute -bottom-[16rem] left-0 -z-10">
-            <img src="./assets/images/shape.png" alt="" />
+            <img src={shape} alt="" />
           </div>
           <div className="container pb-[140px]">
             <div className="grid grid-cols-12 gap-4 md:gap-[30px]">
@@ -39,7 +48,7 @@ const BlogGrid = () => {
                 <div className="img relative mb-[18px] md:mb-[35px] wow overlay-anim zoom-effect overflow-hidden">
                   <img
                     className="w-full h-full rounded-tl-[10px] rounded-tr-[10px]"
-                    src="./assets/images/home-1/news-blog-1.png"
+                    src={newsBlog1}
                     alt=""
                   />
                   <div className="date absolute top-[18px] right-[18px] bg-International-Orange rounded-[3px] flex flex-col items-center justify-center py-[13px] px-5">
@@ -56,7 +65,7 @@ const BlogGrid = () => {
                     Restaurant
                   </h6>
                   <Link
-                    to="blog-details.html"
+                    to="/blog-details"
                     className="block font-plus-jakarta-sans font-semibold text-[14px] lg:text-[16px] xl:text-[21px] leading-[30px] text-white"
                   >
                     Meet Success the Cale Smashing Book By Addy Osmania
@@ -107,7 +116,7 @@ const BlogGrid = () => {
                 <div className="img relative mb-[18px] md:mb-[35px] wow overlay-anim zoom-effect overflow-hidden">
                   <img
                     className="w-full h-full rounded-tl-[10px] rounded-tr-[10px]"
-                    src="./assets/images/home-1/news-blog-2.png"
+                    src={newsBlog2}
                     alt=""
                   />
                   <div className="date absolute top-[18px] right-[18px] bg-International-Orange rounded-[3px] flex flex-col items-center justify-center py-[13px] px-5">
@@ -124,7 +133,7 @@ const BlogGrid = () => {
                     Restaurant
                   </h6>
                   <Link
-                    to="blog-details.html"
+                    to="/blog-details"
                     className="block font-plus-jakarta-sans font-semibold text-[14px] lg:text-[16px] xl:text-[21px] leading-[30px] text-white"
                   >
                     Practical Design Tips Guidelines For Beginner Designers
@@ -175,7 +184,7 @@ const BlogGrid = () => {
                 <div className="img relative mb-[18px] md:mb-[35px] wow overlay-anim zoom-effect overflow-hidden">
                   <img
                     className="w-full h-full rounded-tl-[10px] rounded-tr-[10px]"
-                    src="./assets/images/home-1/news-blog-3.png"
+                    src={newsBlog3}
                     alt=""
                   />
                   <div className="date absolute top-[18px] right-[18px] bg-International-Orange rounded-[3px] flex flex-col items-center justify-center py-[13px] px-5">
@@ -192,7 +201,7 @@ const BlogGrid = () => {
                     Restaurant
                   </h6>
                   <Link
-                    to="blog-details.html"
+                    to="/blog-details"
                     className="block font-plus-jakarta-sans font-semibold text-[14px] lg:text-[16px] xl:text-[21px] leading-[30px] text-white"
                   >
                     Meet Success the Cale Smashing Book By Addy Osmania
@@ -243,7 +252,7 @@ const BlogGrid = () => {
                 <div className="img relative mb-[18px] md:mb-[35px] wow overlay-anim zoom-effect overflow-hidden">
                   <img
                     className="w-full h-full rounded-tl-[10px] rounded-tr-[10px]"
-                    src="./assets/images/About-Us/news-blog-4.png"
+                    src={newsBlog4}
                     alt=""
                   />
                   <div className="date absolute top-[18px] right-[18px] bg-International-Orange rounded-[3px] flex flex-col items-center justify-center py-[13px] px-5">
@@ -260,7 +269,7 @@ const BlogGrid = () => {
                     Restaurant
                   </h6>
                   <Link
-                    to="blog-details.html"
+                    to="/blog-details"
                     className="block font-plus-jakarta-sans font-semibold text-[14px] lg:text-[16px] xl:text-[21px] leading-[30px] text-white"
                   >
                     Meet Success the Cale Smashing Book By Addy Osmania
@@ -311,7 +320,7 @@ const BlogGrid = () => {
                 <div className="img relative mb-[18px] md:mb-[35px] wow overlay-anim zoom-effect overflow-hidden">
                   <img
                     className="w-full h-full rounded-tl-[10px] rounded-tr-[10px]"
-                    src="./assets/images/About-Us/news-blog-5.png"
+                    src={newsBlog5}
                     alt=""
                   />
                   <div className="date absolute top-[18px] right-[18px] bg-International-Orange rounded-[3px] flex flex-col items-center justify-center py-[13px] px-5">
@@ -328,7 +337,7 @@ const BlogGrid = () => {
                     Restaurant
                   </h6>
                   <Link
-                    to="blog-details.html"
+                    to="/blog-details"
                     className="block font-plus-jakarta-sans font-semibold text-[14px] lg:text-[16px] xl:text-[21px] leading-[30px] text-white"
                   >
                     Practical Design Tips Guidelines For Beginner Designers
@@ -379,7 +388,7 @@ const BlogGrid = () => {
                 <div className="img relative mb-[18px] md:mb-[35px] wow overlay-anim zoom-effect overflow-hidden">
                   <img
                     className="w-full h-full rounded-tl-[10px] rounded-tr-[10px]"
-                    src="./assets/images/About-Us/news-blog-6.png"
+                    src={newsBlog6}
                     alt=""
                   />
                   <div className="date absolute top-[18px] right-[18px] bg-International-Orange rounded-[3px] flex flex-col items-center justify-center py-[13px] px-5">
@@ -396,7 +405,7 @@ const BlogGrid = () => {
                     Restaurant
                   </h6>
                   <Link
-                    to="blog-details.html"
+                    to="/blog-details"
                     className="block font-plus-jakarta-sans font-semibold text-[14px] lg:text-[16px] xl:text-[21px] leading-[30px] text-white"
                   >
                     Meet Success the Cale Smashing Book By Addy Osmania
