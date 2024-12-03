@@ -27,7 +27,7 @@ const BestBurger = () => {
                 laoreet nulla et nulla sagittis, sit amet cursus urna mollis.
               </p>
               <Link
-                to="shop-pages.html"
+                to="/shop-pages"
                 className="btn inline-flex items-center justify-center gap-[7px] bg-Beer px-[46px] rounded-md font-jost font-semibold text-[18px] leading-[58px] text-white"
                 data-abc="true"
               >

@@ -1,7 +1,7 @@
 import React from "react";
+import { Link } from "react-router-dom";
 import ourHistory from "./../../assets/images/home-3/our-history.png";
 import shape from "./../../assets/images/shape.png";
-import { Link } from "react-router-dom";
 
 const OurResturent2 = () => {
   return (
@@ -193,7 +193,7 @@ const OurResturent2 = () => {
                 </div>
               </div>
               <Link
-                to="shop-pages.html"
+                to="/shop-pages"
                 className="btn inline-flex items-center justify-center gap-[7px] bg-Beer px-[46px] rounded-md font-jost font-semibold text-[18px] leading-[58px] text-white"
               >
                 <span className="btn__ink"></span>

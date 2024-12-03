@@ -83,7 +83,7 @@ const ChefCard = ({
       <div className="flex items-center justify-between">
         <div>
           <Link
-            to="the-chef-single.html"
+            to="/the-chef-single"
             className="block font-plus-jakarta-sans font-semibold text-white meet-our-master-teams-name"
           >
             {name}

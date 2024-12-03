@@ -763,6 +763,10 @@ table {
 
 /* ripple button animation */
 
+.react-datepicker-wrapper {
+  width: 100%;
+}
+
 /* media query */
 @media only screen and (max-width: 600px) {
   .progress-wrap2 {

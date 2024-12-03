@@ -50,7 +50,7 @@ const BannerSlider2 = () => {
             </h1>
             <div className="flex items-center justify-center gap-x-2 md:gap-x-[27px]">
               <Link
-                to="blog-details.html"
+                to="/blog-details"
                 className="btn inline-flex items-center justify-center gap-[7px] bg-Beer px-[12px] md:px-[41px] rounded-md font-jost font-medium md:font-semibold text-[12px] md:text-[16px] xl:text-[18px] lg:text-[16px] leading-[38px] xl:leading-[58px] lg:leading-[45px] text-white"
               >
                 <span className="btn__ink"></span>
@@ -156,7 +156,7 @@ const BannerSlider2 = () => {
             </h1>
             <div className="flex items-center justify-center gap-x-2 md:gap-x-[27px]">
               <Link
-                to="blog-details.html"
+                to="/blog-details"
                 className="btn inline-flex items-center justify-center gap-[7px] bg-Beer px-[12px] md:px-[41px] rounded-md font-jost font-medium md:font-semibold text-[12px] md:text-[16px] xl:text-[18px] lg:text-[16px] leading-[38px] xl:leading-[58px] lg:leading-[45px] text-white"
               >
                 <span className="btn__ink"></span>

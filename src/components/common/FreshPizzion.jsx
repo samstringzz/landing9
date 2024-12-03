@@ -60,7 +60,7 @@ const FreshPizzion = () => {
               </span>
               <Link
                 className="btn border border-Bright-Orange inline-flex items-center justify-center gap-[7px] font-jost font-semibold the-best-food-desc leading-[50px] text-Bright-Orange px-[31px] rounded-[6px]"
-                to="shop-details.html"
+                to="/shop-details"
               >
                 <span className="btn__ink"></span>
                 <div className="btn__inner">Select Options</div>
@@ -104,7 +104,7 @@ const FreshPizzion = () => {
               </span>
               <Link
                 className="btn border border-Bright-Orange inline-flex items-center justify-center gap-[7px] font-jost font-semibold the-best-food-desc leading-[50px] text-Bright-Orange px-[31px] rounded-[6px]"
-                to="shop-details.html"
+                to="/shop-details"
               >
                 <span className="btn__ink"></span>
                 <div className="btn__inner">Select Options</div>
@@ -148,7 +148,7 @@ const FreshPizzion = () => {
               </span>
               <Link
                 className="btn border border-Bright-Orange inline-flex items-center justify-center gap-[7px] font-jost font-semibold the-best-food-desc leading-[50px] text-Bright-Orange px-[31px] rounded-[6px]"
-                to="shop-details.html"
+                to="/shop-details"
               >
                 <span className="btn__ink"></span>
                 <div className="btn__inner">Select Options</div>
