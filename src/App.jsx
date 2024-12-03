@@ -3,7 +3,7 @@ import { RouterProvider } from "react-router-dom";
 import "swiper/css";
 import "swiper/css/navigation";
 import "swiper/css/pagination";
-import WOW from 'wow.js';
+import WOW from "wow.js";
 import "wow.js/css/libs/animate.css";
 import "./App.css";
 import Router from "./router/Router";
