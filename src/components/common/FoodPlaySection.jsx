@@ -1,16 +1,19 @@
-import React from "react";
-import { Link } from "react-router-dom";
+import React, { useState } from "react";
+import ModalVideo from "react-modal-video";
+import "react-modal-video/css/modal-video.css";
+
 
 const FoodPlaySection = () => {
+  const [isOpen, setIsOpen] = useState(false);
+  
   return (
     <>
-      <div className="food-play-wrapper relative bg-home-1-play-bg bg-cover bg-center h-[300px] md:h-[555px] flex items-center justify-center fade-in  overflow-hidden">
+       <div className="food-play-wrapper relative bg-home-1-play-bg bg-cover bg-center h-[300px] md:h-[555px] flex items-center justify-center fade-in overflow-hidden">
         <div className="video-play-btn ripple">
-          <Link
+          <button
             className="btn play-btn popup-video w-[100px] md:w-[148px] h-[100px] md:h-[148px] !rounded-full bg-International-Orange flex items-center justify-center flex-col font-plus-jakarta-sans font-medium md:font-semibold text-xs md:text-base leading-[20px] text-white"
-            to="https://www.youtube.com/watch?v=pGbIOC83-So"
+            onClick={() => setIsOpen(true)}
           >
-            <span className="btn__ink"></span>
             <div className="btn__inner flex items-center justify-center flex-col">
               <svg
                 width="19"
@@ -38,9 +41,16 @@ const FoodPlaySection = () => {
               </svg>
               play video
             </div>
-          </Link>
+          </button>
         </div>
       </div>
+       {/* ModalVideo Component */}
+       <ModalVideo
+        channel="youtube"
+        isOpen={isOpen}
+        videoId="pGbIOC83-So" // YouTube video ID
+        onClose={() => setIsOpen(false)}
+      />
     </>
   );
 };

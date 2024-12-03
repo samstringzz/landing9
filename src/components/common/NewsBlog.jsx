@@ -35,7 +35,7 @@ const NewsBlog = ({data}) => {
               {data.map((item, index) => (
                 <div
                   key={index}
-                  className="col-span-12 md:col-span-6 lg:col-span-4 bg-Dark-Cyan-Green rounded-bl-[16px] rounded-br-[16px] wow bounceInLeft"
+                  className="col-span-12 md:col-span-6 lg:col-span-4 bg-Dark-Cyan-Green rounded-bl-[16px] rounded-br-[16px] wow bounceInLeft group"
                   data-wow-duration="1s"
                   data-wow-delay="1s"
                 >
