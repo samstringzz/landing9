@@ -1,8 +1,12 @@
-import React from 'react';
+import React, { useState } from 'react';
+import ModalVideo from 'react-modal-video';
+import "react-modal-video/css/modal-video.css";
 import upcomingEvents from "./../../assets/images/home-2/upcoming-events.png";
-import { Link } from 'react-router-dom';
 
 const UpcommingEvents = () => {
+    const [isOpen, setIsOpen] = useState(false);
+
+
   return (
     <>
       <div className="upcomming-events overflow-hidden fade-in">
@@ -12,14 +16,14 @@ const UpcommingEvents = () => {
                     <img className="w-full h-full min-h-[300px]" src={upcomingEvents} alt=""/>
                     <div
                         className="overlay absolute top-1/2 -translate-y-1/2 left-1/2 -translate-x-1/2 max-w-[214px] w-full max-h-[223px] md:max-h-[355px] h-full before:bg-white/20 before:w-full before:h-full before:absolute before:top-0 before:left-0 before:blur flex items-center justify-center border-[3px] border-Bright-Orange">
-                        <div className="play-btn">
-                            <Link to="https://www.youtube.com/watch?v=pGbIOC83-So"
+                        <div className="play-btn cursor-pointer" onClick={() => setIsOpen(true)}>
+                            <span 
                                 className="popup-video w-[65px] h-[65px] bg-white rounded-full flex items-center justify-center relative z-10">
                                 <svg width="15" height="18" viewBox="0 0 15 18" fill="none"
                                     xmlns="http://www.w3.org/2000/svg">
                                     <path d="M14.332 9L0.582029 17.6603L0.582029 0.339746L14.332 9Z" fill="#FB9015" />
                                 </svg>
-                            </Link>
+                            </span>
                         </div>
                     </div>
                 </div>
@@ -102,6 +106,13 @@ const UpcommingEvents = () => {
             </div>
         </div>
     </div>
+    {/* ModalVideo Component */}
+    <ModalVideo
+        channel="youtube"
+        isOpen={isOpen}
+        videoId="pGbIOC83-So" // YouTube video ID
+        onClose={() => setIsOpen(false)}
+      />
     </>
   );
 };

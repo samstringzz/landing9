@@ -9,6 +9,7 @@ import ItalianPizza from "../components/common/ItalianPizza";
 import NewsBlog2 from "../components/common/NewsBlog2";
 import SectionGap from "../components/common/SectionGap";
 import UpcommingEvents from "../components/common/UpcommingEvents";
+import { blogPosts } from "../components/data/blogPosts";
 
 const HomeTwo = () => {
   return (
@@ -50,7 +51,7 @@ const HomeTwo = () => {
       {/* customer feedback */}
 
       {/* news & blog */}
-      <NewsBlog2 />
+      <NewsBlog2 data={blogPosts}/>
       {/* news & blog */}
     </>
   );

@@ -1,3 +1,17 @@
+import { Link } from "react-router-dom";
+import img1 from "./../assets/images/blog-details/blog-details-1.png";
+import img10 from "./../assets/images/blog-details/blog-details-10.png";
+import img11 from "./../assets/images/blog-details/blog-details-11.png";
+import img12 from "./../assets/images/blog-details/blog-details-12.png";
+import img2 from "./../assets/images/blog-details/blog-details-2.png";
+import img3 from "./../assets/images/blog-details/blog-details-3.png";
+import img4 from "./../assets/images/blog-details/blog-details-4.png";
+import img5 from "./../assets/images/blog-details/blog-details-5.png";
+import img6 from "./../assets/images/blog-details/blog-details-6.png";
+import img7 from "./../assets/images/blog-details/blog-details-7.png";
+import img8 from "./../assets/images/blog-details/blog-details-8.png";
+import img9 from "./../assets/images/blog-details/blog-details-9.png";
+
 const BlogDetails = () => {
   return (
     <>
@@ -11,7 +25,7 @@ const BlogDetails = () => {
                   <div className="img overflow-hidden overlay-anim w-full h-full mb-[30px] wow zoom-effect">
                     <img
                       className="w-full h-full"
-                      src="./assets/images/blog-details/blog-details-1.png"
+                      src={img1}
                       alt=""
                     />
                   </div>
@@ -120,7 +134,7 @@ const BlogDetails = () => {
                 <div className="service-2 flex items-center justify-start gap-[25px] mb-10">
                   <div className="img overlay-anim zoom-effect overflow-hidden">
                     <img
-                      src="./assets/images/blog-details/blog-details-2.png"
+                      src={img2}
                       alt=""
                     />
                   </div>
@@ -324,13 +338,13 @@ const BlogDetails = () => {
                   <div className="flex items-center justify-start gap-[34px] mb-10">
                     <div className=" overlay-anim zoom-effect overflow-hidden">
                       <img
-                        src="./assets/images/blog-details/blog-details-3.png"
+                        src={img3}
                         alt=""
                       />
                     </div>
                     <div className=" overlay-anim zoom-effect overflow-hidden">
                       <img
-                        src="./assets/images/blog-details/blog-details-4.png"
+                        src={img4}
                         alt=""
                       />
                     </div>
@@ -366,7 +380,7 @@ const BlogDetails = () => {
                       <div className="overlay-anim zoom-effect overflow-hidden">
                         <img
                           className="w-full h-full"
-                          src="./assets/images/blog-details/blog-details-5.png"
+                          src={img5}
                           alt=""
                         />
                       </div>
@@ -424,7 +438,7 @@ const BlogDetails = () => {
                       <div className="grid grid-cols-12 gap-5 items-center">
                         <div className="col-span-12 lg:col-span-3">
                           <img
-                            src="./assets/images/blog-details/blog-details-6.png"
+                            src={img6}
                             alt=""
                           />
                         </div>
@@ -454,7 +468,7 @@ const BlogDetails = () => {
                         </div>
                         <div className="col-span-12 lg:col-span-3">
                           <img
-                            src="./assets/images/blog-details/blog-details-6.png"
+                            src={img7}
                             alt=""
                           />
                         </div>
@@ -474,7 +488,7 @@ const BlogDetails = () => {
                           <div className="md:col-span-2">
                             <img
                               className="w-[126px] h-[126px]"
-                              src="./assets/images/blog-details/blog-details-8.png"
+                              src={img8}
                               alt=""
                             />
                           </div>
@@ -508,7 +522,7 @@ const BlogDetails = () => {
                         <div className="grid grid-cols-12 gap-4">
                           <div className="md:col-span-2">
                             <img
-                              src="./assets/images/blog-details/blog-details-9.png"
+                              src={img9}
                               className="img img-fluid"
                               alt=""
                             />
@@ -805,7 +819,7 @@ const BlogDetails = () => {
                       <div className="w-[110px] h-[110px] rounded-full overflow-hidden flex-[1_0_110px]">
                         <img
                           className="w-[110px] h-[110px]"
-                          src="./assets/images/blog-details/blog-details-10.png"
+                          src={img10}
                           alt=""
                         />
                       </div>
@@ -867,7 +881,7 @@ const BlogDetails = () => {
                       <div className="w-[110px] h-[110px] rounded-full overflow-hidden flex-[1_0_110px]">
                         <img
                           className="w-[110px] h-[110px]"
-                          src="./assets/images/blog-details/blog-details-11.png"
+                          src={img11}
                           alt=""
                         />
                       </div>
@@ -929,7 +943,7 @@ const BlogDetails = () => {
                       <div className="w-[110px] h-[110px] rounded-full overflow-hidden flex-[1_0_110px]">
                         <img
                           className="w-[110px] h-[110px]"
-                          src="./assets/images/blog-details/blog-details-12.png"
+                          src={img12}
                           alt=""
                         />
                       </div>
