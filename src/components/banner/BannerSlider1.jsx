@@ -15,16 +15,12 @@ const BannerSlider1 = () => {
           el: ".swiper-pagination",
           clickable: true
         }}
-        navigation={{
-          nextEl: ".swiper-button-next",
-          prevEl: ".swiper-button-prev"
-        }}
         loop={true}
         autoplay={{
           delay: 2500,
           disableOnInteraction: true
         }}
-        modules={[Navigation, Autoplay]}
+        modules={[Autoplay]}
       >
         <SwiperSlide className="swiper-slide banner-slider-item">
           <div className="pl-[66px] md:pl-[180px] lg:pl-[278px] xl:pl-[324px] relative z-10 py-[70px] md:py-[150px] lg:pt-[256px] lg:pb-[260px]">
@@ -43,36 +39,14 @@ const BannerSlider1 = () => {
                   />
                 </svg>
               </span>
-              The flavors of life are just a bite away
+              Hi, I'm Alika Maya
             </p>
             <h1 className="banner-title font-plus-jakarta-sans font-bold text-[20px] sm:text-[40px] md:text-[60px] xl:text-[130px] lg:text-[60px] xl:leading-[145px] lg:leading-[65px] text-white mb-[30px] xl:mb-[88px] lg:mb-[40px]">
-              Flavors For
+              Empowering Lives Through
               <br className="hidden sm:block" />
-              Royalty.
+              Style & Inspiration
             </h1>
             <div className="flex items-center justify-start gap-x-2 md:gap-x-[27px]">
-              <Link
-                to="#"
-                className="btn inline-flex items-center justify-center gap-[7px] bg-International-Orange px-[12px] md:px-[41px] rounded-md font-jost font-medium md:font-semibold text-[12px] md:text-[16px] xl:text-[18px] lg:text-[16px] leading-[38px] xl:leading-[58px] lg:leading-[45px] text-white"
-              >
-                <span className="btn__ink"></span>
-                <div className="btn__inner">Read More</div>
-
-                <span>
-                  <svg
-                    width="7"
-                    height="11"
-                    viewBox="0 0 7 11"
-                    fill="none"
-                    xmlns="http://www.w3.org/2000/svg"
-                  >
-                    <path
-                      d="M6.23096 5.78125L1.66846 10.4062C1.51221 10.5625 1.26221 10.5625 1.13721 10.4062L0.512207 9.78125C0.355957 9.625 0.355957 9.40625 0.512207 9.25L4.19971 5.5L0.512207 1.78125C0.355957 1.625 0.355957 1.375 0.512207 1.25L1.13721 0.625C1.26221 0.46875 1.51221 0.46875 1.66846 0.625L6.23096 5.25C6.38721 5.40625 6.38721 5.625 6.23096 5.78125Z"
-                      fill="white"
-                    />
-                  </svg>
-                </span>
-              </Link>
               <div className="banner-icon-text flex items-center gap-1 md:gap-[18px]">
                 <div className="icon">
                   <svg
@@ -152,36 +126,14 @@ const BannerSlider1 = () => {
                   />
                 </svg>
               </span>
-              The flavors of life are just a bite away
+              Hi, I'm Alika Maya
             </p>
             <h1 className="banner-title font-plus-jakarta-sans font-bold text-[20px] sm:text-[40px] md:text-[60px] xl:text-[130px] lg:text-[60px] xl:leading-[145px] lg:leading-[65px] text-white mb-[30px] xl:mb-[88px] lg:mb-[40px]">
-              Flavors For
+              Empowering Lives Through
               <br className="hidden sm:block" />
-              Royalty.
+              Style & Inspiration
             </h1>
             <div className="flex items-center justify-start gap-x-2 md:gap-x-[27px]">
-              <Link
-                to="#"
-                className="btn inline-flex items-center justify-center gap-[7px] bg-International-Orange px-[12px] md:px-[41px] rounded-md font-jost font-medium md:font-semibold text-[12px] md:text-[16px] xl:text-[18px] lg:text-[16px] leading-[38px] xl:leading-[58px] lg:leading-[45px] text-white"
-              >
-                <span className="btn__ink"></span>
-                <div className="btn__inner">Read More</div>
-
-                <span>
-                  <svg
-                    width="7"
-                    height="11"
-                    viewBox="0 0 7 11"
-                    fill="none"
-                    xmlns="http://www.w3.org/2000/svg"
-                  >
-                    <path
-                      d="M6.23096 5.78125L1.66846 10.4062C1.51221 10.5625 1.26221 10.5625 1.13721 10.4062L0.512207 9.78125C0.355957 9.625 0.355957 9.40625 0.512207 9.25L4.19971 5.5L0.512207 1.78125C0.355957 1.625 0.355957 1.375 0.512207 1.25L1.13721 0.625C1.26221 0.46875 1.51221 0.46875 1.66846 0.625L6.23096 5.25C6.38721 5.40625 6.38721 5.625 6.23096 5.78125Z"
-                      fill="white"
-                    />
-                  </svg>
-                </span>
-              </Link>
               <div className="banner-icon-text flex items-center gap-1 md:gap-[18px]">
                 <div className="icon">
                   <svg
@@ -245,38 +197,6 @@ const BannerSlider1 = () => {
           />
         </SwiperSlide>
 
-         {/* Navigation */}
-         <div className="swiper-button-prev border !w-10 md:!w-[66px] !h-10 md:!h-[66px] rounded-full hover:bg-white group lg:!left-[120px] xl:!left-[183px]">
-          <svg
-            width="14"
-            height="12"
-            viewBox="0 0 14 12"
-            fill="none"
-            xmlns="http://www.w3.org/2000/svg" className="!w-5"
-          >
-            <path
-              className="group-hover:fill-Beer"
-              d="M0.223772 5.27955L5.27967 0.223543C5.42399 0.0792188 5.61635 0 5.82145 0C6.02678 0 6.21902 0.0793326 6.36335 0.223543L6.82238 0.682693C6.96659 0.82679 7.04604 1.01926 7.04604 1.22448C7.04604 1.42958 6.96659 1.62854 6.82238 1.77264L3.87285 4.72866H13.2437C13.6662 4.72866 14 5.05942 14 5.48203V6.13115C14 6.55376 13.6662 6.91788 13.2437 6.91788H3.83939L6.82227 9.8904C6.96648 10.0347 7.04593 10.222 7.04593 10.4272C7.04593 10.6322 6.96648 10.8221 6.82227 10.9663L6.36323 11.424C6.21891 11.5683 6.02667 11.647 5.82134 11.647C5.61623 11.647 5.42388 11.5673 5.27955 11.423L0.223659 6.3671C0.0789928 6.22232 -0.000566483 6.02905 1.90735e-06 5.82361C-0.000452995 5.61748 0.0789928 5.4241 0.223772 5.27955Z"
-              fill="white"
-            />
-          </svg>
-        </div>
-        <div className="swiper-button-next border !w-10 md:!w-[66px] !h-10 md:!h-[66px] rounded-full hover:bg-white group lg:!right-[120px] xl:!right-[183px]">
-          <svg
-            width="14"
-            height="12"
-            viewBox="0 0 14 12"
-            fill="none"
-            xmlns="http://www.w3.org/2000/svg"
-            className="!w-5 rotate-180"
-          >
-            <path
-              className="group-hover:fill-Beer"
-              d="M0.223772 5.27955L5.27967 0.223543C5.42399 0.0792188 5.61635 0 5.82145 0C6.02678 0 6.21902 0.0793326 6.36335 0.223543L6.82238 0.682693C6.96659 0.82679 7.04604 1.01926 7.04604 1.22448C7.04604 1.42958 6.96659 1.62854 6.82238 1.77264L3.87285 4.72866H13.2437C13.6662 4.72866 14 5.05942 14 5.48203V6.13115C14 6.55376 13.6662 6.91788 13.2437 6.91788H3.83939L6.82227 9.8904C6.96648 10.0347 7.04593 10.222 7.04593 10.4272C7.04593 10.6322 6.96648 10.8221 6.82227 10.9663L6.36323 11.424C6.21891 11.5683 6.02667 11.647 5.82134 11.647C5.61623 11.647 5.42388 11.5673 5.27955 11.423L0.223659 6.3671C0.0789928 6.22232 -0.000566483 6.02905 1.90735e-06 5.82361C-0.000452995 5.61748 0.0789928 5.4241 0.223772 5.27955Z"
-              fill="white"
-            />
-          </svg>
-        </div>
       </Swiper>
     </>
   );

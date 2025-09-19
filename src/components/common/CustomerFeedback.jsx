@@ -142,16 +142,6 @@ const CustomerFeedback = () => {
                           <p className="font-plus-jakarta-sans text-white font-normal text-base leading-[26px] mb-6">
                             {slide.title}
                           </p>
-                          <ul className="flex items-center justify-start gap-2">
-                            {[...Array(5)].map((index) => (
-                              <li
-                                key={index}
-                                className="bg-Amber w-5 h-5 flex items-center justify-center text-white"
-                              >
-                                <i className="fa-solid fa-star"></i>
-                              </li>
-                            ))}
-                          </ul>
                         </div>
                       </div>
                     </SwiperSlide>

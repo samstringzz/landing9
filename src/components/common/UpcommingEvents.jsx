@@ -38,67 +38,55 @@ const UpcommingEvents = () => {
                         eiusmod tempor incididunt. ut labore
                     </p>
                     <div>
-                        <div className="flex item-center justify-start flex-col md:flex-row gap-4 lg:gap-[30px] mb-[30px] wow bounceInUp"
-                            data-wow-duration="2s" data-wow-delay=".5s">
-                            <div
-                                className="w-[85px] flex item-center justify-end flex-col text-center border border-Bright-Orange rounded-[3px]">
-                                <span
-                                    className="block font-jost font-medium text-[30px] leading-[56px] text-white">03</span>
-                                <span
-                                    className="block bg-Bright-Orange font-jost font-medium text-[12px] leading-[30px] text-white">MAR
-                                    , 2024</span>
+                        {/* Event Card 1 */}
+                        <div className="bg-white rounded-lg p-6 mb-6 shadow-lg">
+                            <div className="flex items-center justify-between mb-4">
+                                <div className="flex items-center gap-3">
+                                    <div className="w-8 h-8 bg-gray-100 rounded-full flex items-center justify-center">
+                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                            <path d="M23 19C23 19.5304 22.7893 20.0391 22.4142 20.4142C22.0391 20.7893 21.5304 21 21 21H3C2.46957 21 1.96086 20.7893 1.58579 20.4142C1.21071 20.0391 1 19.5304 1 19V8C1 7.46957 1.21071 6.96086 1.58579 6.58579C1.96086 6.21071 2.46957 6 3 6H7L9 4H15L17 6H21C21.5304 6 22.0391 6.21071 22.4142 6.58579C22.7893 6.96086 23 7.46957 23 8V19Z" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+                                            <path d="M12 17C14.2091 17 16 15.2091 16 13C16 10.7909 14.2091 9 12 9C9.79086 9 8 10.7909 8 13C8 15.2091 9.79086 17 12 17Z" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+                                        </svg>
+                                    </div>
+                                    <span className="font-plus-jakarta-sans font-semibold text-gray-700">Weddings</span>
+                                </div>
+                                <span className="font-plus-jakarta-sans font-semibold text-gray-700">Kano</span>
                             </div>
-                            <div className="content max-w-[324px]">
-                                <h4
-                                    className="font-plus-jakarta-sans font-semibold text-[22px] leading-[27px] text-white mb-5">
-                                    Grand Opening Restaurant
-                                </h4>
-                                <p className="font-jost font-normal text-[16px] leading-[23px] text-white">
-                                    Dolor sit amet, consectetur adipisicing elit, sed do eiusmod
-                                    tempor incididunt. ut labore
-                                </p>
-                            </div>
-                        </div>
-                        <div className="flex item-center justify-start flex-col md:flex-row gap-4 lg:gap-[30px] mb-[30px] wow bounceInUp"
-                            data-wow-duration="2s" data-wow-delay="1s">
-                            <div
-                                className="w-[85px] flex item-center justify-end flex-col text-center border border-Bright-Orange rounded-[3px]">
-                                <span
-                                    className="block font-jost font-medium text-[30px] leading-[56px] text-white">07</span>
-                                <span
-                                    className="block bg-Bright-Orange font-jost font-medium text-[12px] leading-[30px] text-white">MAR
-                                    , 2024</span>
-                            </div>
-                            <div className="content max-w-[324px]">
-                                <h4
-                                    className="font-plus-jakarta-sans font-semibold text-[22px] leading-[27px] text-white mb-5">
-                                    Italian Handmade Pizzas.
-                                </h4>
-                                <p className="font-jost font-normal text-[16px] leading-[23px] text-white">
-                                    Dolor sit amet, consectetur adipisicing elit, sed do eiusmod
-                                    tempor incididunt. ut labore
-                                </p>
+                            <h3 className="font-plus-jakarta-sans font-bold text-black text-2xl mb-2">Ashraf & Sultana</h3>
+                            <p className="font-jost text-gray-600 mb-2">Kano, Nigeria</p>
+                            <p className="font-jost text-gray-600 mb-4">8/8/2024 • 4:00:00 PM</p>
+                            <p className="font-jost text-gray-500 mb-4">No description available</p>
+                            <div className="flex items-center justify-between">
+                                <span className="font-jost text-gray-600">invitation</span>
+                                <button className="bg-red-500 text-white px-6 py-2 rounded-lg font-plus-jakarta-sans font-semibold hover:bg-red-600 transition-colors duration-300">
+                                    Buy Now
+                                </button>
                             </div>
                         </div>
-                        <div className="flex item-center justify-start flex-col md:flex-row gap-4 lg:gap-[30px] wow bounceInUp"
-                            data-wow-duration="2s" data-wow-delay="1.5s">
-                            <div
-                                className="w-[85px] flex item-center justify-end flex-col text-center border border-Bright-Orange rounded-[3px]">
-                                <span
-                                    className="block font-jost font-medium text-[30px] leading-[56px] text-white">13</span>
-                                <span
-                                    className="block bg-Bright-Orange font-jost font-medium text-[12px] leading-[30px] text-white">MAR
-                                    , 2024</span>
+
+                        {/* Event Card 2 - Duplicate */}
+                        <div className="bg-white rounded-lg p-6 mb-6 shadow-lg">
+                            <div className="flex items-center justify-between mb-4">
+                                <div className="flex items-center gap-3">
+                                    <div className="w-8 h-8 bg-gray-100 rounded-full flex items-center justify-center">
+                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                            <path d="M23 19C23 19.5304 22.7893 20.0391 22.4142 20.4142C22.0391 20.7893 21.5304 21 21 21H3C2.46957 21 1.96086 20.7893 1.58579 20.4142C1.21071 20.0391 1 19.5304 1 19V8C1 7.46957 1.21071 6.96086 1.58579 6.58579C1.96086 6.21071 2.46957 6 3 6H7L9 4H15L17 6H21C21.5304 6 22.0391 6.21071 22.4142 6.58579C22.7893 6.96086 23 7.46957 23 8V19Z" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+                                            <path d="M12 17C14.2091 17 16 15.2091 16 13C16 10.7909 14.2091 9 12 9C9.79086 9 8 10.7909 8 13C8 15.2091 9.79086 17 12 17Z" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+                                        </svg>
+                                    </div>
+                                    <span className="font-plus-jakarta-sans font-semibold text-gray-700">Weddings</span>
+                                </div>
+                                <span className="font-plus-jakarta-sans font-semibold text-gray-700">Kano</span>
                             </div>
-                            <div className="content max-w-[324px]">
-                                <h4
-                                    className="font-plus-jakarta-sans font-semibold text-[22px] leading-[27px] text-white mb-5">
-                                    Best Pizza Deals &amp; Offers
-                                </h4>
-                                <p className="font-jost font-normal text-[16px] leading-[23px] text-white">
-                                    Dolor sit amet, consectetur adipisicing elit, sed do eiusmod
-                                    tempor incididunt. ut labore
-                                </p>
+                            <h3 className="font-plus-jakarta-sans font-bold text-black text-2xl mb-2">Ashraf & Sultana</h3>
+                            <p className="font-jost text-gray-600 mb-2">Kano, Nigeria</p>
+                            <p className="font-jost text-gray-600 mb-4">8/8/2024 • 4:00:00 PM</p>
+                            <p className="font-jost text-gray-500 mb-4">No description available</p>
+                            <div className="flex items-center justify-between">
+                                <span className="font-jost text-gray-600">invitation</span>
+                                <button className="bg-red-500 text-white px-6 py-2 rounded-lg font-plus-jakarta-sans font-semibold hover:bg-red-600 transition-colors duration-300">
+                                    Buy Now
+                                </button>
                             </div>
                         </div>
                     </div>

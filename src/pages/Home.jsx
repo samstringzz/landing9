@@ -1,70 +1,50 @@
 import React from "react";
 import BannerSlider1 from "../components/banner/BannerSlider1";
-import BestFoodMenu from "../components/common/BestFoodMenu";
 import ContactForm from "../components/common/ContactForm";
 import CountingPart from "../components/common/CountingPart";
 import CustomerFeedback from "../components/common/CustomerFeedback";
 import FoodPlaySection from "../components/common/FoodPlaySection";
+import Gallery from "../components/common/Gallery";
 import MeetOurExclusive from "../components/common/MeetOurExclusive";
 import NewsBlog from "../components/common/NewsBlog";
-import OurResturent from "../components/common/OurResturent";
+import Newsletter from "../components/common/Newsletter";
+import OurProducts from "../components/common/OurProducts";
 import SectionGap from "../components/common/SectionGap";
+import ServicesWeOffer from "../components/common/ServicesWeOffer";
+import Tagline from "../components/common/Tagline";
 import TheBestFood from "../components/common/TheBestFood";
+import UpcommingEvents from "../components/common/UpcommingEvents";
 import { newsBlogData } from "../components/data/newsBlogData";
 
 const Home = () => {
   return (
     <>
-      {/* banner slider */}
+      {/* Hero Section */}
       <BannerSlider1 />
 
-      {/* <!-- section gap --> */}
-      <SectionGap />
-      {/* <!-- section gap --> */}
+      {/* Gallery Section */}
+      <Gallery />
 
-      {/* our-restaurant */}
-      <OurResturent />
-      {/* our-restaurant */}
+      {/* Events Section */}
+      <UpcommingEvents />
 
-      {/* food-play-section */}
-      <FoodPlaySection />
-      {/* food-play-section */}
+      {/* Tagline Section */}
+      <Tagline />
 
-      {/* <!-- section gap --> */}
-      <SectionGap />
-      {/* <!-- section gap --> */}
+      {/* Services We Offer Section */}
+      <ServicesWeOffer />
 
-      {/* Best food menu */}
-      <BestFoodMenu />
-      {/* Best food menu */}
-
-      {/* counting-part */}
-      <CountingPart />
-      {/* counting-part */}
-
-      {/* <!-- section gap --> */}
-      <SectionGap />
-      {/* <!-- section gap --> */}
-
-      {/* meet our exclusive */}
-      <MeetOurExclusive />
-      {/* meet our exclusive */}
-
-      {/* the-best-food */}
-      <TheBestFood />
-      {/* the-best-food */}
-
-      {/* ContactForm */}
-      <ContactForm />
-      {/* ContactForm */}
-
-      {/* customer-feedback */}
+      {/* What Our Clients Say Section */}
       <CustomerFeedback />
-      {/* customer-feedback */}
 
-      {/* news and blogs */}
-      <NewsBlog data={newsBlogData}/>
-      {/* news and blogs */}
+      {/* Our Products Section */}
+      <OurProducts />
+
+      {/* Subscribe to Newsletter Section */}
+      <Newsletter />
+
+      {/* Contact Us Section */}
+      <ContactForm />
     </>
   );
 };
